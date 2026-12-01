@@ -215,6 +215,7 @@ DOMAIN-SUFFIX, jinglingbiaozhu.com
 
 DOMAIN-SUFFIX, gitee.com
 DOMAIN-SUFFIX, gitee.io
+DOMAIN-SUFFIX, giteeusercontent.com
 
 
 DOMAIN-SUFFIX, oschina.net
@@ -5870,9 +5871,14 @@ DOMAIN-SUFFIX, hailuoai.com
 DOMAIN-SUFFIX, minimaxi.com
 DOMAIN-SUFFIX, xingyeai.com
 
+# Chatterfly
+DOMAIN-SUFFIX, chatterfly.cn
+DOMAIN-SUFFIX, chatterfly.tencent.com
+DOMAIN-SUFFIX, chatterflycdn.com
 # WorkBuddy
 DOMAIN-SUFFIX, codebuddy.cn
 DOMAIN-SUFFIX, workbuddy.cn
+DOMAIN-SUFFIX, workbuddy.host
 # 腾讯混元
 DOMAIN-SUFFIX, hunyuan.tencent.com
 # 元宝
@@ -6813,6 +6819,7 @@ DOMAIN-SUFFIX, alibabacloud.com.hk
 DOMAIN-SUFFIX, alibabacloud.com.my
 DOMAIN-SUFFIX, alibabacloud.com.sg
 DOMAIN-SUFFIX, alibabacloud.com.tw
+DOMAIN-SUFFIX, alibabacloudsso.com
 DOMAIN-SUFFIX, alicloud.com
 
 DOMAIN, account-cn.alibabacloud.com
@@ -10990,8 +10997,6 @@ DOMAIN-SUFFIX, 114chn.com
 DOMAIN-SUFFIX, 114piaowu.com
 DOMAIN-SUFFIX, 114shouji.com
 DOMAIN-SUFFIX, 119you.com
-DOMAIN-SUFFIX, 123juzi.com
-DOMAIN-SUFFIX, 123juzi.net
 DOMAIN-SUFFIX, 123u.com
 DOMAIN-SUFFIX, 1637.com
 DOMAIN-SUFFIX, 16888.com

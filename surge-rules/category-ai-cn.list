@@ -127,9 +127,14 @@ DOMAIN-SUFFIX, hailuoai.com
 DOMAIN-SUFFIX, minimaxi.com
 DOMAIN-SUFFIX, xingyeai.com
 
+# Chatterfly
+DOMAIN-SUFFIX, chatterfly.cn
+DOMAIN-SUFFIX, chatterfly.tencent.com
+DOMAIN-SUFFIX, chatterflycdn.com
 # WorkBuddy
 DOMAIN-SUFFIX, codebuddy.cn
 DOMAIN-SUFFIX, workbuddy.cn
+DOMAIN-SUFFIX, workbuddy.host
 # 腾讯混元
 DOMAIN-SUFFIX, hunyuan.tencent.com
 # 元宝

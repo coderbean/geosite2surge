@@ -8,6 +8,10 @@ DOMAIN-SUFFIX, fsdreamteam.com
 DOMAIN-SUFFIX, virtualisoftware.com
 DOMAIN, fsdt.virtuali.s3.amazonaws.com
 
+# FlightFactor
+DOMAIN-SUFFIX, flightfactor.aero
+DOMAIN-SUFFIX, x-updater.com
+
 # HiFi
 DOMAIN-SUFFIX, hifisimtech.com
 DOMAIN-SUFFIX, hifisimtech.zendesk.com
