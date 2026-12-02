@@ -1999,7 +1999,8 @@ DOMAIN-SUFFIX, myicloud.net
 DOMAIN-SUFFIX, mylcloud.net
 DOMAIN-SUFFIX, wwwicloud.com
 
-DOMAIN, www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX, icloud.com.akadns.net
+DOMAIN-SUFFIX, icloud.com.edgekey.net
 
 DOMAIN-SUFFIX, 12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX, 12diasderegalosdeitunes.cl
@@ -2832,10 +2833,15 @@ DOMAIN-SUFFIX, xn--kput3imi374g.xn--hxt814e # 苹果手机.网店
 DOMAIN-SUFFIX, xn--ohq11k7pl25iyo8a.cn
 DOMAIN-SUFFIX, xn--ruq8a011kt6y.xn--hxt814e # 苹果保修.网店
 
-DOMAIN, apple.com.akadns.net
-DOMAIN, configuration-lb.ls-apple.com.akadns.net
-DOMAIN, push-apple.com.akadns.net
+# Apple-exclusive CDN domains
+DOMAIN-SUFFIX, apple-support.akadns.net
+DOMAIN-SUFFIX, apple.com.akadns.net
+DOMAIN-SUFFIX, apple.com.edgekey.net
+DOMAIN-SUFFIX, cdn-apple.com.akadns.net
 DOMAIN-SUFFIX, courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX, ls-apple.com.akadns.net
+DOMAIN-SUFFIX, origin-apple.com.akadns.net
+DOMAIN-SUFFIX, push-apple.com.akadns.net
 
 # Domains and services below are available in China mainland
 # Use in config file like this: "geosite:apple@cn"
@@ -4519,6 +4525,7 @@ DOMAIN-SUFFIX, trackserver.shuxinyc.com
 
 DOMAIN-SUFFIX, cctv.cn
 DOMAIN-SUFFIX, cctv.com
+DOMAIN-SUFFIX, cctv.com.cn
 DOMAIN-SUFFIX, cctv4g.com
 DOMAIN-SUFFIX, cctvlib.cn
 DOMAIN-SUFFIX, cctvlib.com.cn
@@ -4531,6 +4538,7 @@ DOMAIN-SUFFIX, chinaepg.cn
 DOMAIN-SUFFIX, chinalive.com
 DOMAIN-SUFFIX, chinaott.com
 DOMAIN-SUFFIX, citv.net.cn
+DOMAIN-SUFFIX, cmgadx.com
 DOMAIN-SUFFIX, cnms.net.cn
 DOMAIN-SUFFIX, cntv.cn
 DOMAIN-SUFFIX, cntv.com.cn
@@ -4550,16 +4558,19 @@ DOMAIN-SUFFIX, olympicchannelchina.cn
 DOMAIN-SUFFIX, ottcn.com
 DOMAIN-SUFFIX, tvcc.cn
 DOMAIN-SUFFIX, tvcc.com.cn
-DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn # 中国广播电视总台.cn
-DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s # 中国广播电视总台.中国
-DOMAIN-SUFFIX, xn--fiq53l90et9fpncc7joo6apn8a.cn # 中央广播电视总台.cn
-DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.cn # 国家广播电视总台.cn
-DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s # 国家广播电视总台.中国
 DOMAIN-SUFFIX, yangshipin.cn
+DOMAIN-SUFFIX, yspapp.cn
 DOMAIN-SUFFIX, zggbdszt.cn
 DOMAIN-SUFFIX, zggbdszt.com.cn
 DOMAIN-SUFFIX, zggbdszt.net.cn
 DOMAIN-SUFFIX, zygbdszt.net.cn
+
+# Punycode domains
+DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn          # 中国广播电视总台.cn
+DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s  # 中国广播电视总台.中国
+DOMAIN-SUFFIX, xn--fiq53l90et9fpncc7joo6apn8a.cn          # 中央广播电视总台.cn
+DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.cn          # 国家广播电视总台.cn
+DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s  # 国家广播电视总台.中国
 
 # Ads/tracking
 DOMAIN-SUFFIX, ad.cctv.com
@@ -9174,6 +9185,7 @@ DOMAIN-SUFFIX, 360.net
 DOMAIN-SUFFIX, 360-jr.com
 DOMAIN-SUFFIX, 360chou.com
 DOMAIN-SUFFIX, 360daikuan.com
+DOMAIN-SUFFIX, 360dlcdn.com
 DOMAIN-SUFFIX, 360huzhubao.com
 DOMAIN-SUFFIX, 360jie.com
 DOMAIN-SUFFIX, 360jinrong.net
@@ -9199,6 +9211,7 @@ DOMAIN-SUFFIX, 360zqaq.com
 DOMAIN-SUFFIX, anquanke.com
 DOMAIN-SUFFIX, appjiagu.com
 DOMAIN-SUFFIX, baomitu.com
+DOMAIN-SUFFIX, dhrest.com
 DOMAIN-SUFFIX, dhsvc.cn
 DOMAIN-SUFFIX, haoso.com
 DOMAIN-SUFFIX, haosou.com
@@ -9235,9 +9248,14 @@ DOMAIN-SUFFIX, urlqh.cn
 DOMAIN-SUFFIX, wukongsafe.cn
 DOMAIN-SUFFIX, xiaoluyouxuan.com
 DOMAIN-SUFFIX, xiaoluzhidian.com
-DOMAIN-SUFFIX, xjietiao.com
 DOMAIN-SUFFIX, youhua.com
 DOMAIN-SUFFIX, yunpan.cn
+
+# 奇富科技（360数科）
+DOMAIN-SUFFIX, 360shuke.com
+DOMAIN-SUFFIX, qifu.com
+DOMAIN-SUFFIX, qifu.tech
+DOMAIN-SUFFIX, xjietiao.com
 
 # 北方矢量
 DOMAIN-SUFFIX, beifangsl.cn

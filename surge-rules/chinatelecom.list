@@ -13,13 +13,15 @@ DOMAIN-SUFFIX, bestpay.cn
 DOMAIN-SUFFIX, bestpay.com.cn
 DOMAIN-SUFFIX, chinatelecom-h.com
 DOMAIN-SUFFIX, chinatelecom.com.cn
-DOMAIN-SUFFIX, chinatelecomglobal.com
-DOMAIN-SUFFIX, chinatelecomhk.com
 DOMAIN-SUFFIX, chntel.com
 DOMAIN-SUFFIX, dlife.cn
 DOMAIN-SUFFIX, play.cn
+DOMAIN-SUFFIX, teleai.com.cn
 DOMAIN-SUFFIX, tv189.com
 DOMAIN-SUFFIX, vnet.cn
+
+DOMAIN-SUFFIX, chinatelecomglobal.com
+DOMAIN-SUFFIX, chinatelecomhk.com
 
 # 3GPP 公网域 (IMS / VoWiFi)
 DOMAIN-SUFFIX, mnc011.mcc460.pub.3gppnetwork.org

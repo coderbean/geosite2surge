@@ -49,6 +49,7 @@ DOMAIN-SUFFIX, aoshu.com
 DOMAIN-SUFFIX, eduu.com
 DOMAIN-SUFFIX, eduuu.com
 DOMAIN-SUFFIX, gaokao.com
+DOMAIN-SUFFIX, kmf.com
 DOMAIN-SUFFIX, speiyou.com
 DOMAIN-SUFFIX, tal.com
 DOMAIN-SUFFIX, xesimg.com
@@ -56,6 +57,10 @@ DOMAIN-SUFFIX, xueersi.com
 DOMAIN-SUFFIX, youjiao.com
 DOMAIN-SUFFIX, zhongkao.com
 DOMAIN-SUFFIX, zuowen.com
+
+# 小木虫
+DOMAIN-SUFFIX, muchong.com
+DOMAIN-SUFFIX, xmcimg.com
 
 DOMAIN-SUFFIX, banmaaike.com
 DOMAIN-SUFFIX, xiaoyuankousuan.com
@@ -170,6 +175,11 @@ DOMAIN-SUFFIX, bczeducation.cn
 # 班小二
 DOMAIN-SUFFIX, banxiaoer.com
 DOMAIN-SUFFIX, banxiaoer.net
+# 众望教育
+DOMAIN-SUFFIX, baoxuexi.cn
+DOMAIN-SUFFIX, baoxuexiedu.com
+DOMAIN-SUFFIX, lxzwedu.com
+DOMAIN-SUFFIX, stzy.com
 # 爱思博特国际教育
 DOMAIN-SUFFIX, beie.org
 # 毕业之家科研服务平台
@@ -195,6 +205,8 @@ DOMAIN-SUFFIX, dgjy.net
 DOMAIN-SUFFIX, dict.cn
 # 对分易
 DOMAIN-SUFFIX, duifene.com
+# 大学生必备网
+DOMAIN-SUFFIX, dxsbb.com
 # 在职研究生教育信息网
 DOMAIN-SUFFIX, eduei.com
 # 中公
@@ -215,6 +227,8 @@ DOMAIN-SUFFIX, gk100.com
 DOMAIN-SUFFIX, guojibk.com
 # 广州应用科技学院
 DOMAIN-SUFFIX, gzasc.com
+# 汉语国学
+DOMAIN-SUFFIX, hanyuguoxue.com
 # 华图
 DOMAIN-SUFFIX, huatu.com
 DOMAIN-SUFFIX, sydw8.com
@@ -262,12 +276,16 @@ DOMAIN-SUFFIX, pigai.org
 # 蜻蜓志愿
 DOMAIN-SUFFIX, qingtingai.net
 # 曲一线教育
+DOMAIN-SUFFIX, 53inside.com
+DOMAIN-SUFFIX, 53zaixian.com
 DOMAIN-SUFFIX, quyixian.com
 # 荣德基教育
 DOMAIN-SUFFIX, rongdeji.cn
 DOMAIN-SUFFIX, rudder.com.cn
 # 公考知识库
 DOMAIN-SUFFIX, saduck.top
+# 星火英语
+DOMAIN-SUFFIX, sparke.cn
 # 深圳大学信息中心信息网络安全协会
 DOMAIN-SUFFIX, szu.app
 DOMAIN-SUFFIX, szu.moe

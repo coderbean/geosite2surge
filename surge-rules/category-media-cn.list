@@ -9,6 +9,7 @@ DOMAIN-SUFFIX, adx.36kr.com
 
 DOMAIN-SUFFIX, cctv.cn
 DOMAIN-SUFFIX, cctv.com
+DOMAIN-SUFFIX, cctv.com.cn
 DOMAIN-SUFFIX, cctv4g.com
 DOMAIN-SUFFIX, cctvlib.cn
 DOMAIN-SUFFIX, cctvlib.com.cn
@@ -21,6 +22,7 @@ DOMAIN-SUFFIX, chinaepg.cn
 DOMAIN-SUFFIX, chinalive.com
 DOMAIN-SUFFIX, chinaott.com
 DOMAIN-SUFFIX, citv.net.cn
+DOMAIN-SUFFIX, cmgadx.com
 DOMAIN-SUFFIX, cnms.net.cn
 DOMAIN-SUFFIX, cntv.cn
 DOMAIN-SUFFIX, cntv.com.cn
@@ -40,16 +42,19 @@ DOMAIN-SUFFIX, olympicchannelchina.cn
 DOMAIN-SUFFIX, ottcn.com
 DOMAIN-SUFFIX, tvcc.cn
 DOMAIN-SUFFIX, tvcc.com.cn
-DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn # 中国广播电视总台.cn
-DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s # 中国广播电视总台.中国
-DOMAIN-SUFFIX, xn--fiq53l90et9fpncc7joo6apn8a.cn # 中央广播电视总台.cn
-DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.cn # 国家广播电视总台.cn
-DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s # 国家广播电视总台.中国
 DOMAIN-SUFFIX, yangshipin.cn
+DOMAIN-SUFFIX, yspapp.cn
 DOMAIN-SUFFIX, zggbdszt.cn
 DOMAIN-SUFFIX, zggbdszt.com.cn
 DOMAIN-SUFFIX, zggbdszt.net.cn
 DOMAIN-SUFFIX, zygbdszt.net.cn
+
+# Punycode domains
+DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.cn          # 中国广播电视总台.cn
+DOMAIN-SUFFIX, xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s  # 中国广播电视总台.中国
+DOMAIN-SUFFIX, xn--fiq53l90et9fpncc7joo6apn8a.cn          # 中央广播电视总台.cn
+DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.cn          # 国家广播电视总台.cn
+DOMAIN-SUFFIX, xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s  # 国家广播电视总台.中国
 
 # Ads/tracking
 DOMAIN-SUFFIX, ad.cctv.com

@@ -190,3 +190,9 @@ DOMAIN-SUFFIX, guoocang.com
 
 # 快递网
 DOMAIN-SUFFIX, kuaidi.com
+
+# 我的快递网
+DOMAIN-SUFFIX, mykuaidi.com
+
+# 优速快递
+DOMAIN-SUFFIX, uce.cn

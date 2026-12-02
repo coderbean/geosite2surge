@@ -31,6 +31,9 @@ DOMAIN-SUFFIX, postoa.com.cn
 # 邮储银行
 DOMAIN-SUFFIX, psbc.com
 
+# 中邮消费金融
+DOMAIN-SUFFIX, youcash.com
+
 # 邮乐网
 DOMAIN-SUFFIX, ule.com
 DOMAIN-SUFFIX, ulecdn.com

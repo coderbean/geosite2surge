@@ -334,9 +334,11 @@ DOMAIN-SUFFIX, xindong.com
 # 游卡
 DOMAIN-SUFFIX, dobest.com
 DOMAIN-SUFFIX, langrenclub.com
+DOMAIN-SUFFIX, sanguosha.cn
 DOMAIN-SUFFIX, sanguosha.com
 DOMAIN-SUFFIX, xhlsgs.com
 DOMAIN-SUFFIX, xinwuji.com
+DOMAIN-SUFFIX, yokagames.com
 DOMAIN-SUFFIX, yokaverse.com
 DOMAIN-SUFFIX, zhuoyou.com
 
@@ -380,15 +382,26 @@ DOMAIN-SUFFIX, happyelements.com
 DOMAIN-SUFFIX, leyuansu.com
 # Enhance Gaming
 DOMAIN-SUFFIX, heavenlywind.cc
+# 欢乐互娱
+DOMAIN-SUFFIX, 123u.com
+DOMAIN-SUFFIX, huanle.com
+# 聚玩游戏
+DOMAIN-SUFFIX, juwan.com
+# ku25游戏平台
+DOMAIN-SUFFIX, ku25.com
 # 完美世界 (Note: geosite:wanmei contains more non-game domains)
 DOMAIN-SUFFIX, laohu.com
 DOMAIN-SUFFIX, wanmei.com
 DOMAIN-SUFFIX, wmsj.cn
 DOMAIN-SUFFIX, wmupd.com
+# 乐子网
+DOMAIN-SUFFIX, lezi.com
 # 乐都网 浙ICP备2024091002号-2
 DOMAIN-SUFFIX, ledu.com
 # 龙图游戏 京ICP备11023195号
 DOMAIN-SUFFIX, longtugame.com
+# 乐府互娱
+DOMAIN-SUFFIX, lovengame.com
 # 北京慕飞科技 京ICP备20006112号-2
 DOMAIN-SUFFIX, morefreegame.com
 # 途游
@@ -401,6 +414,8 @@ DOMAIN-SUFFIX, papegames.cn
 DOMAIN-SUFFIX, papegames.com
 # Phira
 DOMAIN-SUFFIX, phira.cn
+# 儒意景秀
+DOMAIN-SUFFIX, ruyi.cn
 # 盛趣游戏 浙ICP备17039406号-1
 DOMAIN-SUFFIX, sdo.com
 DOMAIN-SUFFIX, shengqugames.com
@@ -421,6 +436,9 @@ DOMAIN-SUFFIX, tgk-wcaime.wahlap.com
 DOMAIN-SUFFIX, maimai.wahlap.com
 ## 中二节奏
 DOMAIN-SUFFIX, chunithm.wahlap.com
+# 第七大道
+DOMAIN-SUFFIX, 7road.com
+DOMAIN-SUFFIX, wan.com
 # Wine游戏助手 京ICP备18041936号
 DOMAIN-SUFFIX, winegame.net
 # 畅玩空间 冀ICP备20019223号
@@ -431,6 +449,9 @@ DOMAIN-SUFFIX, ycgame.com
 DOMAIN-SUFFIX, yjwujian.cn
 # 燕云十六声
 DOMAIN-SUFFIX, yysls.cn
+# 巨人网络
+DOMAIN-SUFFIX, zt-g.com
+DOMAIN-SUFFIX, ztgame.com
 
 
 # 广州市艾美娱乐设备有限公司
@@ -1143,6 +1164,8 @@ DOMAIN-SUFFIX, bsbsb.top
 DOMAIN-SUFFIX, ccw.site
 # CdkeyNoGap
 DOMAIN-SUFFIX, cdkeynogap.com
+# 航拍网
+DOMAIN-SUFFIX, chinahpsy.com
 # 彩视
 DOMAIN-SUFFIX, colorv.com
 # 酷音铃声
@@ -1167,6 +1190,8 @@ DOMAIN-SUFFIX, fengniao.com
 DOMAIN-SUFFIX, img-space.com
 # 游戏狗
 DOMAIN-SUFFIX, gamedog.cn
+# 高手游
+DOMAIN-SUFFIX, gaoshouyou.com
 # 三国杀打小抄官网
 DOMAIN-SUFFIX, goka.top
 # 海读文学
@@ -1225,6 +1250,8 @@ DOMAIN-SUFFIX, rrsp.com.cn
 DOMAIN-SUFFIX, qwapp.top
 DOMAIN-SUFFIX, qwdjapp.com
 DOMAIN-SUFFIX, yichengwlkj.com
+# 声动活泼
+DOMAIN-SUFFIX, shengfm.cn
 # SF轻小说二次元
 DOMAIN-SUFFIX, sfacg.com
 # 书海小说
@@ -1295,6 +1322,8 @@ DOMAIN-SUFFIX, gamewower.com
 DOMAIN-SUFFIX, gcores.com
 ## IGN中国
 DOMAIN-SUFFIX, ign.com.cn
+## 聚侠网
+DOMAIN-SUFFIX, juxia.com
 ## 手游那点事
 DOMAIN-SUFFIX, nadianshi.com
 ## 游戏日报
