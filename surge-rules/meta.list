@@ -529,6 +529,15 @@ DOMAIN-SUFFIX, m.me
 DOMAIN-SUFFIX, messenger.com
 DOMAIN-SUFFIX, nbabot.net
 
+DOMAIN-SUFFIX, ai.meta.com
+DOMAIN-SUFFIX, aidemos.meta.com
+DOMAIN-SUFFIX, llama.com
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, metaaiusercontent.com
+DOMAIN-SUFFIX, metaaivm.com
+DOMAIN-SUFFIX, muse.ai
+DOMAIN-SUFFIX, vibes.ai
+
 DOMAIN-SUFFIX, binoculus.com
 DOMAIN-SUFFIX, buyoculus.com
 DOMAIN-SUFFIX, ocul.us
@@ -568,9 +577,4 @@ DOMAIN-SUFFIX, whatsappbrand.com
 
 
 DOMAIN-SUFFIX, atmeta.com
-DOMAIN-SUFFIX, llama.com
-DOMAIN-SUFFIX, meta.ai
 DOMAIN-SUFFIX, meta.com
-DOMAIN-SUFFIX, metaaiusercontent.com
-DOMAIN-SUFFIX, metaaivm.com
-DOMAIN-SUFFIX, muse.ai

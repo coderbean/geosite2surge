@@ -7028,6 +7028,7 @@ DOMAIN-SUFFIX, vklive.app
 DOMAIN-SUFFIX, vkvideo.ru
 DOMAIN-SUFFIX, vkworkspace.kz
 DOMAIN-SUFFIX, yclients.com
+DOMAIN-SUFFIX, yclients.ru
 
 # IDN ccTLD
 DOMAIN-SUFFIX, xn--80asgb.xn--p1ai # майл.рф
@@ -7797,6 +7798,15 @@ DOMAIN-SUFFIX, m.me
 DOMAIN-SUFFIX, messenger.com
 DOMAIN-SUFFIX, nbabot.net
 
+DOMAIN-SUFFIX, ai.meta.com
+DOMAIN-SUFFIX, aidemos.meta.com
+DOMAIN-SUFFIX, llama.com
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, metaaiusercontent.com
+DOMAIN-SUFFIX, metaaivm.com
+DOMAIN-SUFFIX, muse.ai
+DOMAIN-SUFFIX, vibes.ai
+
 DOMAIN-SUFFIX, binoculus.com
 DOMAIN-SUFFIX, buyoculus.com
 DOMAIN-SUFFIX, ocul.us
@@ -7836,12 +7846,7 @@ DOMAIN-SUFFIX, whatsappbrand.com
 
 
 DOMAIN-SUFFIX, atmeta.com
-DOMAIN-SUFFIX, llama.com
-DOMAIN-SUFFIX, meta.ai
 DOMAIN-SUFFIX, meta.com
-DOMAIN-SUFFIX, metaaiusercontent.com
-DOMAIN-SUFFIX, metaaivm.com
-DOMAIN-SUFFIX, muse.ai
 
 # All .azure domains
 DOMAIN-SUFFIX, azure

@@ -5230,10 +5230,28 @@ DOMAIN-SUFFIX, urumqi-air.com
 ## 厦门航空
 DOMAIN-SUFFIX, xiamenair.com
 
+## Metro
+### 北京地鐵 (from 京ICP备12042668号)
+DOMAIN-SUFFIX, bjsubway.com
+### 廣州地鐵 (from 粤ICP备16116973号)
+DOMAIN-SUFFIX, gzmtr.cc
+DOMAIN-SUFFIX, gzmtr.cn
+DOMAIN-SUFFIX, gzmtr.com
+DOMAIN-SUFFIX, gzmtrticket.com
+DOMAIN-SUFFIX, yoyoticket.com
+### 上海地鐵 (from 沪ICP备16013416号)
+DOMAIN-SUFFIX, shmetro.com
+### 深圳地鐵 (from 粤ICP备11086602号)
+DOMAIN-SUFFIX, shenzhenmc.com
+DOMAIN-SUFFIX, szmc.net
+
 ## 北京市政交通一卡通
 DOMAIN-SUFFIX, bmac.com.cn
 ## 重庆通卡
 DOMAIN-SUFFIX, cqtk.com.cn
+## 岭南通 (from 粤ICP备2021033103号)
+DOMAIN-SUFFIX, gdpass.com
+DOMAIN-SUFFIX, lingnanpass.com
 ## 北京如意行
 DOMAIN-SUFFIX, ruubypay.com
 ## 上海交通卡
@@ -5241,6 +5259,9 @@ DOMAIN-SUFFIX, sctcd.com
 DOMAIN-SUFFIX, sptcc.com
 ## 深圳通
 DOMAIN-SUFFIX, shenzhentong.com
+
+## 中国交通通信信息中心
+DOMAIN-SUFFIX, cttic.cn
 
 ## 一些钱包 app 里手机交通卡供应商
 DOMAIN-SUFFIX, nfcos.cn
@@ -11908,7 +11929,6 @@ DOMAIN-SUFFIX, shenmayouxi.com
 DOMAIN-SUFFIX, sheui.com
 DOMAIN-SUFFIX, shijiexia.com
 DOMAIN-SUFFIX, shineacc.com # 苏ICP备15050341号-2
-DOMAIN-SUFFIX, shmetro.com
 DOMAIN-SUFFIX, shoujihuifu.com
 DOMAIN-SUFFIX, shouyoubus.com
 DOMAIN-SUFFIX, shssp.org # 沪ICP备16053588号

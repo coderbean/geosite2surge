@@ -176,6 +176,15 @@ DOMAIN-SUFFIX, lpsnmedia.net
 DOMAIN-SUFFIX, manus.im
 DOMAIN-SUFFIX, manuscdn.com
 
+DOMAIN-SUFFIX, ai.meta.com
+DOMAIN-SUFFIX, aidemos.meta.com
+DOMAIN-SUFFIX, llama.com
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, metaaiusercontent.com
+DOMAIN-SUFFIX, metaaivm.com
+DOMAIN-SUFFIX, muse.ai
+DOMAIN-SUFFIX, vibes.ai
+
 # Main domain
 DOMAIN-SUFFIX, chat.com
 DOMAIN-SUFFIX, chatgpt.com
@@ -264,12 +273,6 @@ DOMAIN-SUFFIX, typesafe.ai
 # Kimi/Moonshot
 DOMAIN-SUFFIX, kimi.ai
 DOMAIN-SUFFIX, moonshot.ai
-
-# Meta
-DOMAIN-SUFFIX, meta.ai
-DOMAIN-SUFFIX, metaaivm.com
-DOMAIN-SUFFIX, metaaiusercontent.com
-DOMAIN-SUFFIX, muse.ai
 
 DOMAIN-SUFFIX, agentclientprotocol.com
 DOMAIN-SUFFIX, anythingllm.com
