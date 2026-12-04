@@ -18,7 +18,6 @@ DOMAIN-SUFFIX, taobao
 DOMAIN-SUFFIX, tmall
 DOMAIN-SUFFIX, unicom
 DOMAIN-SUFFIX, weibo
-DOMAIN-SUFFIX, xihuan
 DOMAIN-SUFFIX, yun
 
 DOMAIN-SUFFIX, xn--9krt00a # 微博
@@ -1878,12 +1877,6 @@ DOMAIN-SUFFIX, yyds.co
 
 
 # 麦当劳中国
-# https://www.iana.org/domains/root/db/mcd.html
-# mcd (Revoked)
-
-# https://www.iana.org/domains/root/db/mcdonalds.html
-# mcdonalds (Revoked)
-
 # McDonald's Australia
 DOMAIN-SUFFIX, happymeal.com.au
 DOMAIN-SUFFIX, mcdelivery.com.au
@@ -3897,6 +3890,8 @@ DOMAIN-SUFFIX, dulupay.com
 DOMAIN-SUFFIX, heepay.com
 ## 合利宝
 DOMAIN-SUFFIX, helipay.com
+## 惠民汇付
+DOMAIN-SUFFIX, hmhpay.com
 ## 新生支付
 DOMAIN-SUFFIX, hnapay.com
 ## 徽商期货有限责任公司
@@ -5141,6 +5136,8 @@ DOMAIN-SUFFIX, 12371.cn
 DOMAIN-SUFFIX, 12377.cn
 DOMAIN-SUFFIX, gov.cn
 DOMAIN-SUFFIX, mil.cn
+## 杭州市民卡
+DOMAIN-SUFFIX, 96225.com
 ## 中华全国总工会
 DOMAIN-SUFFIX, acftu.org
 ## 重庆数字资源集团
@@ -5293,32 +5290,67 @@ DOMAIN-SUFFIX, xiamenair.com
 ## Metro
 ### 北京地鐵 (from 京ICP备12042668号)
 DOMAIN-SUFFIX, bjsubway.com
+### 佛山地鐵 (from 粤ICP备10009365号)
+DOMAIN-SUFFIX, fmetro.net
+### 福州地鐵 (from 闽ICP备16012495号)
+DOMAIN-SUFFIX, fzmtr.com
 ### 廣州地鐵 (from 粤ICP备16116973号)
 DOMAIN-SUFFIX, gzmtr.cc
 DOMAIN-SUFFIX, gzmtr.cn
 DOMAIN-SUFFIX, gzmtr.com
 DOMAIN-SUFFIX, gzmtrticket.com
 DOMAIN-SUFFIX, yoyoticket.com
+### 杭州地鐵 (from 浙ICP备11050664号)
+DOMAIN-SUFFIX, hzmetro.cn
+DOMAIN-SUFFIX, hzmetro.com
+DOMAIN-SUFFIX, hzmetro.com.cn
+DOMAIN-SUFFIX, hzmetro.net
+DOMAIN-SUFFIX, xn--ces58mzziik1c.com
+### 廈門地鐵 (from 闽ICP备12004272号)
+DOMAIN-SUFFIX, i-amtr.com
+DOMAIN-SUFFIX, xmgdjt.com.cn
+DOMAIN-SUFFIX, xmgdjt.net
+DOMAIN-SUFFIX, xmgdjt.net.cn
+### 京港地鐵 (from 京ICP备06071032号)
+DOMAIN-SUFFIX, mtr.bj.cn
+### 港鐵（深圳）(from 粤ICP备10034134号)
+DOMAIN-SUFFIX, mtrsz.com.cn
 ### 上海地鐵 (from 沪ICP备16013416号)
 DOMAIN-SUFFIX, shmetro.com
 ### 深圳地鐵 (from 粤ICP备11086602号)
 DOMAIN-SUFFIX, shenzhenmc.com
 DOMAIN-SUFFIX, szmc.net
 
+## Tram
+### 深圳市現代有軌電車 (from 粤ICP备17075895号)
+DOMAIN-SUFFIX, szlhtram.com
+
 ## 北京市政交通一卡通
 DOMAIN-SUFFIX, bmac.com.cn
 ## 重庆通卡
 DOMAIN-SUFFIX, cqtk.com.cn
+## 羊城通 (from 粤ICP备05075419号)
+DOMAIN-SUFFIX, cyctapp.cn
+DOMAIN-SUFFIX, cyctapp.com
+DOMAIN-SUFFIX, gzyct.com
+DOMAIN-SUFFIX, gzyctyxgs.cn
+DOMAIN-SUFFIX, yangct.cn
+## 東莞通 (from 粤ICP备14100465号)
+DOMAIN-SUFFIX, dongguantong.com.cn
 ## 岭南通 (from 粤ICP备2021033103号)
 DOMAIN-SUFFIX, gdpass.com
 DOMAIN-SUFFIX, lingnanpass.com
 ## 北京如意行
 DOMAIN-SUFFIX, ruubypay.com
-## 上海交通卡
+## 上海都市旅游卡 (from 沪ICP备17021439号)
 DOMAIN-SUFFIX, sctcd.com
+DOMAIN-SUFFIX, shanghaipass.com.cn
+## 上海公共交通卡 (from 沪ICP备17034709号)
 DOMAIN-SUFFIX, sptcc.com
 ## 深圳通
 DOMAIN-SUFFIX, shenzhentong.com
+## 厦门e通卡 (from 闽ICP备05020919号)
+DOMAIN-SUFFIX, xmecard.com
 
 ## 中国交通通信信息中心
 DOMAIN-SUFFIX, cttic.cn
@@ -9659,7 +9691,6 @@ DOMAIN-SUFFIX, yiwanzhushou.com
 # TLDs
 DOMAIN-SUFFIX, anquan
 DOMAIN-SUFFIX, shouji
-DOMAIN-SUFFIX, xihuan
 DOMAIN-SUFFIX, yun
 
 DOMAIN-SUFFIX, 360.cn

@@ -1,9 +1,3 @@
-# https://www.iana.org/domains/root/db/cbs.html
-# cbs (Revoked)
-
-# https://www.iana.org/domains/root/db/showtime.html
-# showtime (Revoked)
-
 DOMAIN-SUFFIX, cbs.com
 DOMAIN-SUFFIX, cbscorporation.com
 DOMAIN-SUFFIX, cbsi.com

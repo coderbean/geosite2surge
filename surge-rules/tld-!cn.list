@@ -333,14 +333,11 @@ DOMAIN-SUFFIX, calvinklein # Calvin Klein
 DOMAIN-SUFFIX, gap # The Gap, Inc.
 DOMAIN-SUFFIX, gucci # Guccio Gucci S.p.a.
 DOMAIN-SUFFIX, hermes # Hermes Internatinoal
-DOMAIN-SUFFIX, lancaster # Fashion Domains
-DOMAIN-SUFFIX, lipsy # Lipsy Ltd
 DOMAIN-SUFFIX, mango # Fashion Domains
 DOMAIN-SUFFIX, nextdirect # Next PLC
 DOMAIN-SUFFIX, next # Next PLC
 DOMAIN-SUFFIX, nike # Nike, Inc.
 DOMAIN-SUFFIX, omega # The Swatch Group Ltd
-DOMAIN-SUFFIX, redstone # Redstone Haute Couture Co., Ltd.
 DOMAIN-SUFFIX, swatch # The Swatch Group Ltd
 
 # Geographic top-level domains
@@ -383,7 +380,6 @@ DOMAIN-SUFFIX, frl        # Friesland, Netherlands
 DOMAIN-SUFFIX, gal        # Galicia, Spain
 DOMAIN-SUFFIX, gent       # Ghent, Belgium
 DOMAIN-SUFFIX, hamburg    # Hamburg, Germany
-DOMAIN-SUFFIX, helsinki   # Helsinki, Finland
 DOMAIN-SUFFIX, irish      # Ireland
 DOMAIN-SUFFIX, ist        # İstanbul, Turkey
 DOMAIN-SUFFIX, istanbul   # İstanbul, Turkey
@@ -426,7 +422,6 @@ DOMAIN-SUFFIX, abbvie # Abbott Laboratories
 DOMAIN-SUFFIX, aetna # Aetna Life Insurance Company
 DOMAIN-SUFFIX, bms # Bristol-Myers Squibb Company
 DOMAIN-SUFFIX, boehringer # Boehringer Ingelheim Pharma GmbH & Co. KG
-DOMAIN-SUFFIX, dabur # Dabur India Limited
 DOMAIN-SUFFIX, fresenius # Fresenius Immobilien-Verwaltungs-GmbH
 DOMAIN-SUFFIX, jnj # Johnson & Johnson Services, Inc.
 DOMAIN-SUFFIX, sanofi # Health Wellness Domains
@@ -605,12 +600,10 @@ DOMAIN-SUFFIX, xn--mgb2ddes  #  اليمن Yemen
 # Automotive Domains
 DOMAIN-SUFFIX, aaa # American Automobile Association
 DOMAIN-SUFFIX, audi # Automotive Domains
-DOMAIN-SUFFIX, bentley # Bentley Motors Limited
 DOMAIN-SUFFIX, bmw # Bayerische Motoren Werke AG
 DOMAIN-SUFFIX, bridgestone # Bridgestone Corporation
 DOMAIN-SUFFIX, case # Fiat Industrial S.p.A
 DOMAIN-SUFFIX, datsun # Nissan Motor Company
-DOMAIN-SUFFIX, dunlop # The Goodyear Tire & Rubber Company
 DOMAIN-SUFFIX, ferrari # Fiat Industrial S.p.A
 DOMAIN-SUFFIX, firestone # Bridgestone Corporation
 DOMAIN-SUFFIX, ford # Ford Motor Company
@@ -697,7 +690,6 @@ DOMAIN-SUFFIX, open # American Express Travel Related Services Company, Inc.
 DOMAIN-SUFFIX, pictet # Pictet Europe S.A.
 DOMAIN-SUFFIX, pnc # PNC Financial Services
 DOMAIN-SUFFIX, pohl # Deutsche Vermögensberatung Aktiengesellschaft DVAG
-DOMAIN-SUFFIX, pramerica # Prudential Financial, Inc.
 DOMAIN-SUFFIX, prudential # Prudential Financial, Inc.
 DOMAIN-SUFFIX, pru # Prudential Financial, Inc.
 DOMAIN-SUFFIX, pwc # PwC Business Trust
@@ -710,7 +702,6 @@ DOMAIN-SUFFIX, ubank # National Australia Bank Limited
 DOMAIN-SUFFIX, ubs # UBS AG
 DOMAIN-SUFFIX, vanguard # The Vanguard Group, Inc.
 DOMAIN-SUFFIX, visa # Visa International Service Association
-DOMAIN-SUFFIX, wolterskluwer # Wolters Kluwer N.V.
 
 # Home & Garden Domains
 DOMAIN-SUFFIX, aquarelle # Aquarelle.com
@@ -805,7 +796,6 @@ DOMAIN-SUFFIX, intuit # Intuit Administrative Services, Inc.
 DOMAIN-SUFFIX, java # Oracle Corporation
 DOMAIN-SUFFIX, jmp # Matrix IP LLC
 DOMAIN-SUFFIX, jprs # Japan Registry Services Co., Ltd.
-DOMAIN-SUFFIX, juniper # Juniper Networks, Inc.
 DOMAIN-SUFFIX, kddi # Kddi Corporation
 DOMAIN-SUFFIX, kindle # Amazon
 DOMAIN-SUFFIX, kpn # Technology Domains
@@ -832,7 +822,6 @@ DOMAIN-SUFFIX, ricoh # Ricoh Company, Ltd.
 DOMAIN-SUFFIX, rogers # Rogers Communications Partnership
 DOMAIN-SUFFIX, sakura # Sakura Internet Inc.
 DOMAIN-SUFFIX, sfr # Societe Francaise du Radiotelephone
-DOMAIN-SUFFIX, shaw # Shaw Cablesystems G.P.
 DOMAIN-SUFFIX, skype # Microsoft
 DOMAIN-SUFFIX, sling # Hughes Satellite Systems Corporation
 DOMAIN-SUFFIX, smart # Smart Communications, Inc.
@@ -853,7 +842,6 @@ DOMAIN-SUFFIX, zappos # Amazon
 DOMAIN-SUFFIX, chanel # Chanel International B.V.
 DOMAIN-SUFFIX, clinique # ELC Online Inc.
 DOMAIN-SUFFIX, lamer # ELC Online Inc.
-DOMAIN-SUFFIX, natura # Natura Cosmeticos S.A.
 DOMAIN-SUFFIX, origins # ELC Online Inc.
 
 # Consumables Domains

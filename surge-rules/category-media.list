@@ -216,12 +216,6 @@ DOMAIN-SUFFIX, bowenpress.com
 DOMAIN-SUFFIX, c-span.org
 DOMAIN-SUFFIX, c-spanvideo.org
 
-# https://www.iana.org/domains/root/db/cbs.html
-# cbs (Revoked)
-
-# https://www.iana.org/domains/root/db/showtime.html
-# showtime (Revoked)
-
 DOMAIN-SUFFIX, cbs.com
 DOMAIN-SUFFIX, cbscorporation.com
 DOMAIN-SUFFIX, cbsi.com
@@ -1551,9 +1545,6 @@ DOMAIN-SUFFIX, skysportsracing.com
 
 # CDN
 DOMAIN-SUFFIX, cn-cdn1.skymansion.net
-
-# All .theguardian domains
-# theguardian (never delegated)
 
 DOMAIN-SUFFIX, dev-guardianapis.com
 DOMAIN-SUFFIX, dev-theguardian.com

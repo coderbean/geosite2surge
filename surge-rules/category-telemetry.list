@@ -2476,12 +2476,6 @@ DOMAIN-SUFFIX, yyds.co
 
 
 # 麦当劳中国
-# https://www.iana.org/domains/root/db/mcd.html
-# mcd (Revoked)
-
-# https://www.iana.org/domains/root/db/mcdonalds.html
-# mcdonalds (Revoked)
-
 # McDonald's Australia
 DOMAIN-SUFFIX, happymeal.com.au
 DOMAIN-SUFFIX, mcdelivery.com.au
