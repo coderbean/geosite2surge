@@ -147,8 +147,11 @@ DOMAIN-SUFFIX, robinfrontend-pa.googleapis.com
 
 # Google AI Studio
 DOMAIN, ai.google.dev
+DOMAIN, alkalicore-pa.clients.google.com
 DOMAIN, alkalicore-pa.clients6.google.com
+DOMAIN, alkalimakersuite-pa.clients.google.com
 DOMAIN, alkalimakersuite-pa.clients6.google.com
+DOMAIN, webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN, webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX, generativeai.google
 DOMAIN-SUFFIX, makersuite.google.com
@@ -194,6 +197,8 @@ DOMAIN-SUFFIX, flow.google.com
 DOMAIN-SUFFIX, aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+DOMAIN, aicode.clients.google.com
+DOMAIN, aicode.clients6.google.com
 DOMAIN-SUFFIX, aicode.googleapis.com
 DOMAIN-SUFFIX, aida.googleapis.com
 
@@ -204,7 +209,9 @@ DOMAIN-SUFFIX, opal.google.com
 # Antigravity
 DOMAIN, antigravity-pa.googleapis.com
 DOMAIN, antigravity.googleapis.com
+DOMAIN, antigravity.static.usercontent.goog
 DOMAIN-SUFFIX, antigravity.google
+DOMAIN-SUFFIX, antigravity.google.com
 DOMAIN-SUFFIX, antigravity-unleash.goog
 
 # Stitch
