@@ -85,3 +85,6 @@ DOMAIN-SUFFIX, stitch.withgoogle.com
 # Gemma
 DOMAIN-SUFFIX, gemma.ai
 
+# Google Search AI Mode
+DOMAIN-SUFFIX, g.ai
+

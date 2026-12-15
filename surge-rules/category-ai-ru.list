@@ -21,6 +21,9 @@ DOMAIN-SUFFIX, giga.chat
 # GPTunnel (LLM aggregator)
 DOMAIN-SUFFIX, gptunnel.ru
 
+# Kvantora (LLM aggregator)
+DOMAIN-SUFFIX, kvantora.ai
+
 # Polza (LLM aggregator)
 DOMAIN-SUFFIX, polza.ai
 

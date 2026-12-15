@@ -43,6 +43,9 @@ DOMAIN-SUFFIX, giga.chat
 # GPTunnel (LLM aggregator)
 DOMAIN-SUFFIX, gptunnel.ru
 
+# Kvantora (LLM aggregator)
+DOMAIN-SUFFIX, kvantora.ai
+
 # Polza (LLM aggregator)
 DOMAIN-SUFFIX, polza.ai
 
@@ -303,6 +306,7 @@ DOMAIN-SUFFIX, melfm.ru
 DOMAIN-SUFFIX, pishi-pravilno.ru    # Website about proper spelling in russian
 DOMAIN-SUFFIX, pravilno-pishem.ru   # Website about proper spelling in russian
 DOMAIN-SUFFIX, tak-pravilno.com     # Website about proper spelling in russian
+DOMAIN-SUFFIX, tomyo.app            # Platform for learning Chinese
 
 # "Networked city" — an russian automated information system that integrates educational institutions of all types into a single information network
 DOMAIN-SUFFIX, altaiobr04.ru
@@ -2558,6 +2562,7 @@ DOMAIN, report.ap.yandex-net.ru
 # Alfa-Bank
 DOMAIN-SUFFIX, alfa.me
 DOMAIN-SUFFIX, alfabank.ru
+DOMAIN-SUFFIX, alfabank.sale
 DOMAIN-SUFFIX, alfabank.st
 DOMAIN-SUFFIX, alfadirect.ru
 DOMAIN-SUFFIX, myapelsin.ru
@@ -2764,6 +2769,7 @@ DOMAIN-SUFFIX, t-investlab.ru
 DOMAIN-SUFFIX, t-j.ru
 DOMAIN-SUFFIX, t-ofp.ru
 DOMAIN-SUFFIX, t-pulse.ru
+DOMAIN-SUFFIX, t-static-wv.ru
 DOMAIN-SUFFIX, t-static.ru
 DOMAIN-SUFFIX, t-stekovka.ru
 DOMAIN-SUFFIX, t-tech.dev
@@ -2773,6 +2779,7 @@ DOMAIN-SUFFIX, t-technologies.ru
 DOMAIN-SUFFIX, t-tolk.ru
 DOMAIN-SUFFIX, t.finance
 DOMAIN-SUFFIX, tb-esim.ru
+DOMAIN-SUFFIX, tb.ru
 DOMAIN-SUFFIX, tbank-online.com
 DOMAIN-SUFFIX, tbank.ru
 DOMAIN-SUFFIX, tconf.ru
@@ -3127,8 +3134,8 @@ DOMAIN-SUFFIX, foto-planeta.com   # Photo encyclopedia of settlements
 DOMAIN-SUFFIX, gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
 DOMAIN-SUFFIX, hostland.ru        # Russian hosting provider
 DOMAIN-SUFFIX, litres.ru          # E-book and audiobook service
-DOMAIN-SUFFIX, meteoinfo.ru       # Hydrometeorological Center of Russia
 DOMAIN-SUFFIX, megabitus.com      # Russian internet connection quality measurement service
+DOMAIN-SUFFIX, meteoinfo.ru       # Hydrometeorological Center of Russia
 DOMAIN-SUFFIX, ngenix.net         # NGENIX is a Russian provider of acceleration and security services for public web resources
 DOMAIN-SUFFIX, nplus1.ru          # N+1, popular science magazine
 DOMAIN-SUFFIX, ognihome.com       # OGNI HOME resident portal
@@ -3141,10 +3148,16 @@ DOMAIN-SUFFIX, robohall.tech      # Robohall, creative engineering and robotics 
 DOMAIN-SUFFIX, srv-hub.org        # Website builder
 DOMAIN-SUFFIX, t1.cloud           # Russian cloud storage provider
 DOMAIN-SUFFIX, taxsee.com         # Taxi for business (self-employed drivers)
+DOMAIN-SUFFIX, tiwi.pro           # Service for beauty professionals
 DOMAIN-SUFFIX, vigo.tech          # Vigo, network and content delivery quality monitoring
 DOMAIN-SUFFIX, vimu.tv            # Vimu Media Player
 DOMAIN-SUFFIX, yourgood.app       # CRM for small business
 DOMAIN-SUFFIX, zapishu.me         # Online booking and CRM service for private specialists
+
+# edna (Russian CPaaS/messaging vendor)
+DOMAIN-SUFFIX, edna.id
+DOMAIN-SUFFIX, edna.io
+DOMAIN-SUFFIX, edna.ru
 
 ## eXpress corporate messenger
 DOMAIN-SUFFIX, corp.express

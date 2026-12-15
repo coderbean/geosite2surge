@@ -553,6 +553,9 @@ DOMAIN-SUFFIX, stitch.withgoogle.com
 # Gemma
 DOMAIN-SUFFIX, gemma.ai
 
+# Google Search AI Mode
+DOMAIN-SUFFIX, g.ai
+
 DOMAIN-SUFFIX, googleplay.com
 DOMAIN-SUFFIX, play-fe.googleapis.com
 DOMAIN-SUFFIX, play-games.googleusercontent.com
