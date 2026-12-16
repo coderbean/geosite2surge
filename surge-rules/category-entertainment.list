@@ -2415,6 +2415,7 @@ DOMAIN-SUFFIX, googlevideo.com
 DOMAIN-SUFFIX, wide-youtube.l.google.com
 DOMAIN-SUFFIX, withyoutube.com
 DOMAIN-SUFFIX, youtu.be
+DOMAIN-SUFFIX, youtube-3rd-party.com
 DOMAIN-SUFFIX, youtube-nocookie.com
 DOMAIN-SUFFIX, youtube-ui.l.google.com
 DOMAIN-SUFFIX, youtube.ae
@@ -2584,6 +2585,7 @@ DOMAIN-SUFFIX, youtubekids.com
 DOMAIN-SUFFIX, youtubemobilesupport.com
 DOMAIN-SUFFIX, yt.be
 DOMAIN-SUFFIX, ytimg.com
+
 DOMAIN, yt3.googleusercontent.com
 
 # Ads/tracking

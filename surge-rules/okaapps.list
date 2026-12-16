@@ -1,4 +1,4 @@
-DOMAIN-SUFFIX, domain:okaapps.com
+DOMAIN-SUFFIX, okaapps.com
 
 # CN part of okaapps
-URL-REGEX, ^(.+\.)*zh\.okaapps\.com$
+DOMAIN-SUFFIX, zh.okaapps.com

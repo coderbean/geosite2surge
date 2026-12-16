@@ -3271,7 +3271,6 @@ DOMAIN-SUFFIX, doh.iqiyi.com
 
 # Kuaishou
 DOMAIN-SUFFIX, hdns.ksyun.com
-DOMAIN-SUFFIX, kuaishou.httpdns.pro
 
 # Meituan
 DOMAIN-SUFFIX, httpdns.meituan.com
@@ -3293,6 +3292,7 @@ DOMAIN-SUFFIX, httpdns.ocloud.oppomobile.com
 DOMAIN-SUFFIX, dns.weixin.qq.com
 DOMAIN-SUFFIX, dns.weixin.qq.com.cn
 DOMAIN-SUFFIX, httpdns.kg.qq.com
+DOMAIN-SUFFIX, httpdns.pro
 
 # HeyTap
 DOMAIN-SUFFIX, httpdns.ocloud.heytapmobi.com
@@ -3309,7 +3309,6 @@ DOMAIN-SUFFIX, httpdns.cctv.com
 DOMAIN-SUFFIX, httpdns.danuoyi.tbcache.com
 DOMAIN-SUFFIX, httpdns.gslb.yy.com
 DOMAIN-SUFFIX, httpdns.kwd.inkuai.com
-DOMAIN-SUFFIX, httpdns.pro
 DOMAIN-SUFFIX, httpdns.volcengineapi.com
 DOMAIN-SUFFIX, httpdns.yunxindns.com
 DOMAIN-SUFFIX, httpdns.zhihu.com
@@ -6317,7 +6316,6 @@ DOMAIN-SUFFIX, 116cd.net
 DOMAIN-SUFFIX, anxia.com
 DOMAIN-SUFFIX, sq.cc
 
-DOMAIN-SUFFIX, alicloudccp.com
 DOMAIN-SUFFIX, alipan.com
 DOMAIN-SUFFIX, aliyundrive.cloud
 DOMAIN-SUFFIX, aliyundrive.com
@@ -6999,6 +6997,7 @@ DOMAIN-SUFFIX, lingxigames.com
 DOMAIN-SUFFIX, alibabadns.com
 DOMAIN-SUFFIX, alicdn.com
 DOMAIN-SUFFIX, alicloudapi.com
+DOMAIN-SUFFIX, alicloudccp.com
 DOMAIN-SUFFIX, alidayu.com
 DOMAIN-SUFFIX, alidns.com
 DOMAIN-SUFFIX, aligfwaf.com
@@ -7090,7 +7089,6 @@ DOMAIN-SUFFIX, baichuan-sdk.alicdn.com
 DOMAIN-SUFFIX, nbsdk-baichuan.alicdn.com
 DOMAIN-SUFFIX, tce.alicdn.com
 
-DOMAIN-SUFFIX, alicloudccp.com
 DOMAIN-SUFFIX, alipan.com
 DOMAIN-SUFFIX, aliyundrive.cloud
 DOMAIN-SUFFIX, aliyundrive.com
@@ -11291,7 +11289,6 @@ DOMAIN-SUFFIX, 8264.com
 DOMAIN-SUFFIX, 84399.com
 DOMAIN-SUFFIX, 885.com
 DOMAIN-SUFFIX, 8m2.net
-DOMAIN-SUFFIX, 900.la
 DOMAIN-SUFFIX, 900cha.com # 冀ICP备2024081752号-2
 DOMAIN-SUFFIX, 917.com
 DOMAIN-SUFFIX, 91danji.com
