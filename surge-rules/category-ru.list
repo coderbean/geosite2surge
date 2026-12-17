@@ -3131,6 +3131,7 @@ DOMAIN-SUFFIX, vladlink.ru        # Vladlink
 DOMAIN-SUFFIX, mcc250.pub.3gppnetwork.org # Mobile IMS
 
 # Other services
+DOMAIN-SUFFIX, 1440.space         # Russian aerospace company
 DOMAIN-SUFFIX, 3ebra.net          # Zebra Net Bureau, web development agency
 DOMAIN-SUFFIX, apptrackpets.com   # Pet GPS tracker service (Yandex Cloud, reg.ru)
 DOMAIN-SUFFIX, chat2desk.com      # Omnichannel communications platform and chat center
@@ -3138,6 +3139,7 @@ DOMAIN-SUFFIX, flomni.com         # Omnichannel communications platform
 DOMAIN-SUFFIX, foto-planeta.com   # Photo encyclopedia of settlements
 DOMAIN-SUFFIX, gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
 DOMAIN-SUFFIX, hostland.ru        # Russian hosting provider
+DOMAIN-SUFFIX, imob.is            # Fromni URL shortener
 DOMAIN-SUFFIX, litres.ru          # E-book and audiobook service
 DOMAIN-SUFFIX, megabitus.com      # Russian internet connection quality measurement service
 DOMAIN-SUFFIX, meteoinfo.ru       # Hydrometeorological Center of Russia

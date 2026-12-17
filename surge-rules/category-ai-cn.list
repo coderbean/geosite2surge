@@ -98,6 +98,7 @@ DOMAIN-SUFFIX, yiyan.baidu.com
 DOMAIN-SUFFIX, dumate.cn
 
 # 秒哒
+DOMAIN-SUFFIX, appmiaoda.com
 DOMAIN-SUFFIX, miaoda.cn
 
 # MCP World
@@ -163,6 +164,9 @@ DOMAIN-SUFFIX, faxingbao.com
 DOMAIN-SUFFIX, kechuangai.com
 DOMAIN-SUFFIX, kling-ai.com
 DOMAIN-SUFFIX, klingai.com
+
+# 页问（美团）
+DOMAIN-SUFFIX, tabbit.com
 
 # 上海秘塔网络科技
 DOMAIN-SUFFIX, meta.law

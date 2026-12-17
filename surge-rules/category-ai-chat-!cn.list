@@ -205,6 +205,7 @@ DOMAIN-SUFFIX, oaistatsig.com
 DOMAIN-SUFFIX, oaiusercontent.com
 DOMAIN-SUFFIX, openai.com
 DOMAIN-SUFFIX, openai.org
+DOMAIN-SUFFIX, openaifoundation.org
 DOMAIN-SUFFIX, openaimerge.com
 DOMAIN-SUFFIX, searchgpt.com
 DOMAIN-SUFFIX, sora.com
@@ -292,6 +293,9 @@ DOMAIN-SUFFIX, moonshot.ai
 DOMAIN-SUFFIX, qwen.ai
 DOMAIN-SUFFIX, qwen.com
 DOMAIN-SUFFIX, qwenlm.ai
+
+# Tabbit
+DOMAIN-SUFFIX, tabbit.ai
 
 DOMAIN-SUFFIX, agentclientprotocol.com
 DOMAIN-SUFFIX, anythingllm.com
