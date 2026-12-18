@@ -12,6 +12,7 @@ DOMAIN-SUFFIX, wwwapplemusic.com
 DOMAIN-SUFFIX, music.apple.com
 
 # Domains and services below are available in China mainland
+DOMAIN, amp-api-edge.media.apple.com
 DOMAIN, amp-api-edge.music.apple.com
 DOMAIN, amp-api.music.apple.com
 DOMAIN, js-cdn.music.apple.com
