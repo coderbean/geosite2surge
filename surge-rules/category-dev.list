@@ -738,6 +738,41 @@ DOMAIN-SUFFIX, unityads.unity3d.com
 DOMAIN-SUFFIX, v8.dev
 DOMAIN-SUFFIX, v8project.org
 
+DOMAIN-SUFFIX, ai-sdk.dev
+DOMAIN-SUFFIX, err.sh
+DOMAIN-SUFFIX, hyper.is
+DOMAIN-SUFFIX, nextjs.org
+DOMAIN-SUFFIX, now.sh
+DOMAIN-SUFFIX, skills.sh
+DOMAIN-SUFFIX, static.fun
+DOMAIN-SUFFIX, title.sh
+DOMAIN-SUFFIX, turborepo.dev
+DOMAIN-SUFFIX, turborepo.org
+DOMAIN-SUFFIX, vercel-dns.com
+DOMAIN-SUFFIX, vercel-insights.com
+DOMAIN-SUFFIX, vercel-status.com
+DOMAIN-SUFFIX, vercel-storage.com
+DOMAIN-SUFFIX, vercel.app
+DOMAIN-SUFFIX, vercel.blog
+DOMAIN-SUFFIX, vercel.com
+DOMAIN-SUFFIX, vercel.dev
+DOMAIN-SUFFIX, vercel.events
+DOMAIN-SUFFIX, vercel.live
+DOMAIN-SUFFIX, vercel.pub
+DOMAIN-SUFFIX, vercel.sh
+DOMAIN-SUFFIX, vercel.store
+DOMAIN-SUFFIX, zeit-world.co.uk
+DOMAIN-SUFFIX, zeit-world.com
+DOMAIN-SUFFIX, zeit-world.net
+DOMAIN-SUFFIX, zeit-world.org
+DOMAIN-SUFFIX, zeit.co
+DOMAIN-SUFFIX, zeit.sh
+DOMAIN-SUFFIX, zeitworld.com
+
+# v0
+DOMAIN-SUFFIX, v0.app
+DOMAIN-SUFFIX, v0.com
+
 DOMAIN-SUFFIX, webflow-ext.com
 DOMAIN-SUFFIX, webflow.com
 DOMAIN-SUFFIX, webflow.io
@@ -856,6 +891,7 @@ DOMAIN-SUFFIX, rockylinux.org
 DOMAIN-SUFFIX, rpmfusion.org
 DOMAIN-SUFFIX, scientificlinux.org
 DOMAIN-SUFFIX, scoop.sh
+DOMAIN-SUFFIX, shadcn.com
 DOMAIN-SUFFIX, shellcheck.net
 DOMAIN-SUFFIX, shields.io
 DOMAIN-SUFFIX, sqlite.org

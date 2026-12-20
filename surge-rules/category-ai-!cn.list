@@ -295,10 +295,24 @@ DOMAIN-SUFFIX, qwenlm.ai
 # Tabbit
 DOMAIN-SUFFIX, tabbit.ai
 
+# Lovable
+DOMAIN-SUFFIX, lovable.app
+DOMAIN-SUFFIX, lovable.dev
+DOMAIN-SUFFIX, lovableproject.com
+
+# Suno
+DOMAIN-SUFFIX, suno.ai
+DOMAIN-SUFFIX, suno.com
+
+# v0 (Vercel)
+DOMAIN-SUFFIX, v0.app
+DOMAIN-SUFFIX, v0.dev
+
 DOMAIN-SUFFIX, agentclientprotocol.com
 DOMAIN-SUFFIX, anythingllm.com
 DOMAIN-SUFFIX, arena.ai
 DOMAIN-SUFFIX, artificialanalysis.ai
+DOMAIN-SUFFIX, bolt.new
 DOMAIN-SUFFIX, chutes.ai
 DOMAIN-SUFFIX, clawhub.ai
 DOMAIN-SUFFIX, cline.bot
