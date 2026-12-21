@@ -8261,6 +8261,16 @@ DOMAIN-SUFFIX, whynotbi.com
 
 DOMAIN-SUFFIX, mindgeek.com
 
+# https://en.wikipedia.org/wiki/MrBeast
+DOMAIN-SUFFIX, beastgames.com
+DOMAIN-SUFFIX, beastphilanthropy.org
+DOMAIN-SUFFIX, feastables.com
+DOMAIN-SUFFIX, lunchly.com
+DOMAIN-SUFFIX, mrbeast.store
+DOMAIN-SUFFIX, mrbeastburger.com
+DOMAIN-SUFFIX, mrbeastjobs.com
+DOMAIN-SUFFIX, themostdangerousgames.com
+
 # source: https://crt.sh/?id=26260477772
 DOMAIN-SUFFIX, hellomoto.com
 DOMAIN-SUFFIX, moto.com

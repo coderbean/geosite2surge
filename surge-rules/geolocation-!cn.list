@@ -298,6 +298,9 @@ DOMAIN-SUFFIX, qwenlm.ai
 # Tabbit
 DOMAIN-SUFFIX, tabbit.ai
 
+# Kling
+DOMAIN-SUFFIX, kling.ai
+
 # Lovable
 DOMAIN-SUFFIX, lovable.app
 DOMAIN-SUFFIX, lovable.dev
@@ -7333,31 +7336,46 @@ DOMAIN-SUFFIX, api-priconne-redive.cygames.jp
 DOMAIN-SUFFIX, omotenashi.cygames.jp
 DOMAIN, prd-priconne-redive.akamaized.net
 
+DOMAIN-SUFFIX, emea-competitiveops.com
 DOMAIN-SUFFIX, historyofdota.com
 DOMAIN-SUFFIX, historyofdota.net
 DOMAIN-SUFFIX, historyofdota.org
 DOMAIN-SUFFIX, instituteofwar.org
 DOMAIN-SUFFIX, molesports.com
+DOMAIN-SUFFIX, playriftbound.com
+DOMAIN-SUFFIX, rdatasrv.net
+DOMAIN-SUFFIX, rgmerch.io
 DOMAIN-SUFFIX, rgpub.io
 DOMAIN-SUFFIX, riot-games.com
+DOMAIN-SUFFIX, riot-store.co.kr
 DOMAIN-SUFFIX, riot.com
 DOMAIN-SUFFIX, riot.net
+DOMAIN-SUFFIX, riotcdn.com
 DOMAIN-SUFFIX, riotcdn.net
+DOMAIN-SUFFIX, riotesports.com
+DOMAIN-SUFFIX, riotesportsdata.com
 DOMAIN-SUFFIX, riotgames.co.kr
 DOMAIN-SUFFIX, riotgames.com
 DOMAIN-SUFFIX, riotgames.info
+DOMAIN-SUFFIX, riotgames.io
 DOMAIN-SUFFIX, riotgames.jp
 DOMAIN-SUFFIX, riotgames.net
 DOMAIN-SUFFIX, riotgames.tv
 DOMAIN-SUFFIX, riotpin.com
 DOMAIN-SUFFIX, riotpoints.com
+DOMAIN-SUFFIX, riotsports.com
 DOMAIN-SUFFIX, rstatic.net
 DOMAIN-SUFFIX, supremacy.com
 DOMAIN-SUFFIX, supremacy.net
+DOMAIN-SUFFIX, tellstones.com
+
+DOMAIN, riotgamespatcher-a.akamaihd.net
 
 
-# League of Lengends
+# League of Legends
+DOMAIN-SUFFIX, arcane.com
 DOMAIN-SUFFIX, championshipseriesleague.com
+DOMAIN-SUFFIX, competetft.com
 DOMAIN-SUFFIX, lcsmerch.com
 DOMAIN-SUFFIX, leaguehighschool.com
 DOMAIN-SUFFIX, leagueoflegends.ca
@@ -7384,20 +7402,30 @@ DOMAIN-SUFFIX, lolusercontent.com
 DOMAIN-SUFFIX, lpl.com.cn
 DOMAIN-SUFFIX, pvp.net
 DOMAIN-SUFFIX, pvp.tv
+DOMAIN-SUFFIX, teamfighttactics.com
 DOMAIN-SUFFIX, ulol.com
+DOMAIN-SUFFIX, wildriftesports.com
 
 DOMAIN, lolstatic-a.akamaihd.net
 
 
+# Legends of Runeterra
+DOMAIN-SUFFIX, playruneterra.com
+
+
 # Valorant
 DOMAIN-SUFFIX, playvalorant.com
+DOMAIN-SUFFIX, valorantesports.com
 
 
 # Riot Forge
+DOMAIN-SUFFIX, bandletale.com
+DOMAIN-SUFFIX, convrgencegame.com
+DOMAIN-SUFFIX, hextechmayhem.com
 DOMAIN-SUFFIX, riotforgegames.com
 DOMAIN-SUFFIX, ruinedking.com
-DOMAIN-SUFFIX, convrgencegame.com
-
+DOMAIN-SUFFIX, songofnunu.com
+DOMAIN-SUFFIX, themageseeker.com
 
 # roblox cn domains is added to tencent-games
 DOMAIN-SUFFIX, blox.com
@@ -29263,6 +29291,16 @@ DOMAIN-SUFFIX, whynotbi.com
 
 
 DOMAIN-SUFFIX, mindgeek.com
+
+# https://en.wikipedia.org/wiki/MrBeast
+DOMAIN-SUFFIX, beastgames.com
+DOMAIN-SUFFIX, beastphilanthropy.org
+DOMAIN-SUFFIX, feastables.com
+DOMAIN-SUFFIX, lunchly.com
+DOMAIN-SUFFIX, mrbeast.store
+DOMAIN-SUFFIX, mrbeastburger.com
+DOMAIN-SUFFIX, mrbeastjobs.com
+DOMAIN-SUFFIX, themostdangerousgames.com
 
 # source: https://crt.sh/?id=26260477772
 DOMAIN-SUFFIX, hellomoto.com
