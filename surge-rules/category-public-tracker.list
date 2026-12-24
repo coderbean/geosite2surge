@@ -261,3 +261,12 @@ DOMAIN, tracker.zum.bi
 DOMAIN, ttk2.nbaonlineservice.com
 DOMAIN, udp-tracker.shittyurl.org
 DOMAIN, xtremewrestlingtorrents.net
+
+# Bootstrap Nodes
+DOMAIN, dht.ftorrent.com
+DOMAIN, dht.libtorrent.org
+DOMAIN, dht.transmissionbt.com
+DOMAIN, dht.wifi.pps.univ-paris-diderot.fr
+DOMAIN, router.bittorrent.com
+DOMAIN, router.bt.ouinet.work
+DOMAIN, router.utorrent.com
