@@ -1,0 +1,89 @@
+# CAPTCHA services provided to third-party websites
+# Shared hosts which are also required by reCAPTCHA are not listed here
+
+DOMAIN-SUFFIX, geetest.com
+DOMAIN-SUFFIX, geevisit.com
+DOMAIN-SUFFIX, gsensebot.com
+
+DOMAIN, geetest.datasink.sensorsdata.cn
+
+DOMAIN-SUFFIX, botstop.com
+DOMAIN-SUFFIX, hcaptcha.com
+DOMAIN-SUFFIX, hcaptchastatus.com
+
+DOMAIN-SUFFIX, vaptcha.com
+DOMAIN-SUFFIX, vaptcha.net
+
+
+## Multi domains
+# Alibaba Cloud
+DOMAIN-SUFFIX, captcha-open-southeast.aliyuncs.com
+DOMAIN-SUFFIX, captcha-open.aliyuncs.com
+
+# Arkose Labs (FunCaptcha)
+DOMAIN-SUFFIX, arkoselabs.com
+DOMAIN-SUFFIX, funcaptcha.com
+
+# Captcha.eu
+DOMAIN-SUFFIX, captcha.at
+DOMAIN-SUFFIX, captcha.eu
+
+# Cloudflare Turnstile
+DOMAIN-SUFFIX, challenges.cloudflare-cn.com
+DOMAIN-SUFFIX, challenges.cloudflare.com
+
+# CyberSiARA
+DOMAIN-SUFFIX, cybersiara.com
+DOMAIN-SUFFIX, mycybersiara.com
+
+# Friendly Captcha
+DOMAIN-SUFFIX, frcapi.com
+DOMAIN-SUFFIX, friendlycaptcha.com
+DOMAIN-SUFFIX, friendlycaptcha.eu
+
+# Google reCAPTCHA
+DOMAIN-SUFFIX, recaptcha-cn.net
+DOMAIN-SUFFIX, recaptcha.google.com
+DOMAIN-SUFFIX, recaptcha.net
+DOMAIN-SUFFIX, recaptchaenterprise.googleapis.com
+
+# HUMAN (PerimeterX)
+DOMAIN, captcha.px-cdn.net
+DOMAIN, captcha.px-cloud.net
+
+# NetEase Yidun
+DOMAIN-SUFFIX, dun.163.com
+DOMAIN-SUFFIX, dun.163yun.com
+DOMAIN, cstaticdun.126.net
+DOMAIN, necaptcha.nosdn.127.net
+
+# Shumei
+DOMAIN-SUFFIX, fengkongcloud.cn
+DOMAIN-SUFFIX, fengkongcloud.com
+
+# Tencent
+DOMAIN-SUFFIX, captcha.gtimg.com
+DOMAIN-SUFFIX, captcha.qcloud.com
+DOMAIN-SUFFIX, captcha.qq.com
+DOMAIN-SUFFIX, tycaptcha.com
+
+# TrustCaptcha
+DOMAIN-SUFFIX, trustcaptcha.com
+DOMAIN-SUFFIX, trustcomponent.com
+
+## Single domains
+DOMAIN-SUFFIX, altcha.org            # ALTCHA
+DOMAIN-SUFFIX, awswaf.com            # AWS WAF
+DOMAIN-SUFFIX, captcha-delivery.com  # DataDome
+DOMAIN-SUFFIX, captcha.luosimao.com  # Luosimao
+DOMAIN-SUFFIX, captcha.yunpian.com   # Yunpian
+DOMAIN-SUFFIX, captchafox.com        # CaptchaFox
+DOMAIN-SUFFIX, captchas.net          # Captchas.net
+DOMAIN-SUFFIX, capy.me               # Capy
+DOMAIN-SUFFIX, dingxiang-inc.com     # Dingxiang
+DOMAIN-SUFFIX, eu-captcha.eu         # EU CAPTCHA (Myra Security)
+DOMAIN-SUFFIX, leminnow.com          # Lemin
+DOMAIN-SUFFIX, mtcaptcha.com         # MTCaptcha
+DOMAIN-SUFFIX, nucaptcha.com         # NuCaptcha
+DOMAIN-SUFFIX, privatecaptcha.com    # Private Captcha
+DOMAIN-SUFFIX, prosopo.io            # Prosopo Procaptcha
