@@ -23,6 +23,8 @@ DOMAIN-SUFFIX, twvid.com
 DOMAIN-SUFFIX, vine.co
 DOMAIN-SUFFIX, x.com
 
+DOMAIN, o30969.ingest.us.sentry.io
+
 DOMAIN-SUFFIX, grok.com
 DOMAIN-SUFFIX, grok.x.com
 DOMAIN-SUFFIX, grokbot.com

@@ -121,6 +121,10 @@ DOMAIN-SUFFIX, rutrk.org
 DOMAIN-SUFFIX, soyjak.party
 DOMAIN-SUFFIX, soyjak.st
 
+DOMAIN-SUFFIX, v2ex.co
+DOMAIN-SUFFIX, v2ex.com
+DOMAIN-SUFFIX, v2ex.pro
+
 DOMAIN-SUFFIX, xda-cdn.com
 DOMAIN-SUFFIX, xda-developers.com
 DOMAIN-SUFFIX, xdaforums.com
@@ -144,5 +148,3 @@ DOMAIN-SUFFIX, questionablequesting.com
 DOMAIN-SUFFIX, safechat.com
 DOMAIN-SUFFIX, sis001.com
 DOMAIN-SUFFIX, spacebattles.com
-DOMAIN-SUFFIX, v2ex.co
-DOMAIN-SUFFIX, v2ex.com

@@ -596,6 +596,8 @@ DOMAIN-SUFFIX, twvid.com
 DOMAIN-SUFFIX, vine.co
 DOMAIN-SUFFIX, x.com
 
+DOMAIN, o30969.ingest.us.sentry.io
+
 # Use `geosite:mailru-group` if you want to match the entire VK Group
 DOMAIN-SUFFIX, mvk.com
 DOMAIN-SUFFIX, vk.cc
