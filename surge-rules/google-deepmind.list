@@ -40,6 +40,7 @@ DOMAIN, appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX, g.ai
+DOMAIN-SUFFIX, google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini

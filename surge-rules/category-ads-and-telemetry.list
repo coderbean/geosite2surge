@@ -431,6 +431,10 @@ DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
 DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
 DOMAIN-SUFFIX, registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+DOMAIN-SUFFIX, cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX, dashscope.aliyuncs.com
+
 # Ads/tracking
 DOMAIN-SUFFIX, acjs.aliyun.com
 DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com
@@ -2855,6 +2859,7 @@ DOMAIN, amp-api.apps.apple.com
 DOMAIN, api-edge.apps.apple.com
 DOMAIN, communities.apple.com
 DOMAIN, configuration.ls.apple.com
+DOMAIN, device-config.pcms.apple.com
 DOMAIN, discussionschinese.apple.com
 DOMAIN, fides-pol.apple.com
 DOMAIN, gspe12-cn-ssl.ls.apple.com
@@ -3049,6 +3054,7 @@ DOMAIN, stats.avito.ru
 DOMAIN-SUFFIX, baidu
 
 DOMAIN-SUFFIX, 91.com
+DOMAIN-SUFFIX, aipage.cn
 DOMAIN-SUFFIX, aipage.com
 DOMAIN-SUFFIX, antpcdn.com
 DOMAIN-SUFFIX, apollo.auto
@@ -3064,6 +3070,7 @@ DOMAIN-SUFFIX, baidubcr.com
 DOMAIN-SUFFIX, baiducontent.com
 DOMAIN-SUFFIX, baidupcs.com
 DOMAIN-SUFFIX, baidustatic.com
+DOMAIN-SUFFIX, baiduyijian.com
 DOMAIN-SUFFIX, baiduyuncdn.cn
 DOMAIN-SUFFIX, baiduyuncdn.com
 DOMAIN-SUFFIX, baiduyuncdn.net
@@ -3073,6 +3080,7 @@ DOMAIN-SUFFIX, bce-cdn.cn
 DOMAIN-SUFFIX, bce-cdn.com
 DOMAIN-SUFFIX, bce-cdn.net
 DOMAIN-SUFFIX, bcebos.com
+DOMAIN-SUFFIX, bcehost.com
 DOMAIN-SUFFIX, bcelive.com
 DOMAIN-SUFFIX, bdcloudapi.com
 DOMAIN-SUFFIX, bdimg.com
@@ -3085,6 +3093,7 @@ DOMAIN-SUFFIX, bdydns.cn
 DOMAIN-SUFFIX, bdydns.com
 DOMAIN-SUFFIX, bdydns.net
 DOMAIN-SUFFIX, chuanke.com
+DOMAIN-SUFFIX, cysuo.com
 DOMAIN-SUFFIX, dlnel.com
 DOMAIN-SUFFIX, dlnel.org
 DOMAIN-SUFFIX, duapp.com
@@ -3222,6 +3231,7 @@ DOMAIN-SUFFIX, building.fun
 DOMAIN-SUFFIX, instreet.com
 DOMAIN-SUFFIX, doubao-dev.com
 DOMAIN-SUFFIX, doubao.com
+DOMAIN-SUFFIX, doubao.link
 DOMAIN-SUFFIX, doubaoapps.com
 DOMAIN-SUFFIX, doubaocdn.com
 DOMAIN-SUFFIX, hi-butterfly.cn
@@ -3517,6 +3527,10 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com
 
 # 北京引力弹弓科技有限公司 京ICP备2024062284号
@@ -4094,7 +4108,9 @@ DOMAIN-SUFFIX, vlabvod.com
 # CapCut
 DOMAIN-SUFFIX, capcut.cn
 DOMAIN-SUFFIX, capcut.com
+DOMAIN-SUFFIX, capcutapi.com
 DOMAIN-SUFFIX, capcutcdn-us.com
+DOMAIN-SUFFIX, capcutstatic.com
 
 # 今日头条
 DOMAIN-SUFFIX, toutiao.com
@@ -5057,6 +5073,7 @@ DOMAIN, appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX, g.ai
+DOMAIN-SUFFIX, google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -7919,6 +7936,7 @@ DOMAIN-SUFFIX, azurecosmosdb.info
 DOMAIN-SUFFIX, azurecosmosdb.net
 DOMAIN-SUFFIX, azurecr-test.cn
 DOMAIN-SUFFIX, azurecr.cn
+DOMAIN-SUFFIX, azurecr.io
 DOMAIN-SUFFIX, azuredatabricks.net
 DOMAIN-SUFFIX, azuredevopslaunch.com
 DOMAIN-SUFFIX, azuredigitaltwin.com
@@ -7961,7 +7979,7 @@ DOMAIN-SUFFIX, cosmosdb.net
 DOMAIN-SUFFIX, devopsms.com
 DOMAIN-SUFFIX, gotcosmos.com
 DOMAIN-SUFFIX, hdinsightservices.cn
-DOMAIN-SUFFIX, in.applicationinsights.azure.com
+DOMAIN-SUFFIX, int-azure-api.net
 DOMAIN-SUFFIX, management-azure-devices-int.net
 DOMAIN-SUFFIX, management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX, management-azure-devices.cn
@@ -8019,8 +8037,6 @@ DOMAIN-SUFFIX, azchcdns.com
 
 DOMAIN, azure.microsoft.com
 DOMAIN, azuremarketplace.microsoft.com
-DOMAIN, dc.applicationinsights.azure.com
-DOMAIN, live.applicationinsights.azure.com
 
 # Azure DNS
 DOMAIN-SUFFIX, azure-dns.cn
@@ -8040,6 +8056,9 @@ DOMAIN-SUFFIX, azure-dns-7.cn
 DOMAIN-SUFFIX, azure-dns-8.cn
 DOMAIN-SUFFIX, azure-dns-9.cn
 DOMAIN-SUFFIX, azure-dns-10.cn
+
+# Telemetry
+DOMAIN-SUFFIX, applicationinsights.azure.com
 
 # All .bing domains
 DOMAIN-SUFFIX, bing
@@ -8145,26 +8164,7 @@ DOMAIN, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN, github-production-user-asset-6210df.s3.amazonaws.com
 
 # Azure Blob Storage
-DOMAIN, productionresultssa0.blob.core.windows.net
-DOMAIN, productionresultssa1.blob.core.windows.net
-DOMAIN, productionresultssa2.blob.core.windows.net
-DOMAIN, productionresultssa3.blob.core.windows.net
-DOMAIN, productionresultssa4.blob.core.windows.net
-DOMAIN, productionresultssa5.blob.core.windows.net
-DOMAIN, productionresultssa6.blob.core.windows.net
-DOMAIN, productionresultssa7.blob.core.windows.net
-DOMAIN, productionresultssa8.blob.core.windows.net
-DOMAIN, productionresultssa9.blob.core.windows.net
-DOMAIN, productionresultssa10.blob.core.windows.net
-DOMAIN, productionresultssa11.blob.core.windows.net
-DOMAIN, productionresultssa12.blob.core.windows.net
-DOMAIN, productionresultssa13.blob.core.windows.net
-DOMAIN, productionresultssa14.blob.core.windows.net
-DOMAIN, productionresultssa15.blob.core.windows.net
-DOMAIN, productionresultssa16.blob.core.windows.net
-DOMAIN, productionresultssa17.blob.core.windows.net
-DOMAIN, productionresultssa18.blob.core.windows.net
-DOMAIN, productionresultssa19.blob.core.windows.net
+URL-REGEX, ^productionresultssa\d+\.blob\.core\.windows\.net$
 
 # Telemetry
 DOMAIN-SUFFIX, cafe.github.com
@@ -8636,6 +8636,7 @@ DOMAIN-SUFFIX, vsallin.net
 DOMAIN-SUFFIX, wbd.ms
 DOMAIN-SUFFIX, what-fan.net
 DOMAIN-SUFFIX, windows-int.net
+DOMAIN-SUFFIX, windows-ppe.net
 DOMAIN-SUFFIX, windows.com
 DOMAIN-SUFFIX, windows.net
 DOMAIN-SUFFIX, windows.nl
@@ -8732,6 +8733,7 @@ DOMAIN-SUFFIX, honkaiimpact3.com
 
 # 星穹鐵道
 DOMAIN-SUFFIX, honkaistarrail.com
+DOMAIN-SUFFIX, starrails.com
 
 # 短網址
 DOMAIN-SUFFIX, hoyo.link
@@ -9882,6 +9884,7 @@ DOMAIN-SUFFIX, tencentcloud-aiot.com
 DOMAIN-SUFFIX, tencentcloudapi.com
 DOMAIN-SUFFIX, tencentcloudclub.com
 DOMAIN-SUFFIX, tencentcloudcr.com
+DOMAIN-SUFFIX, tencentcloudmaas.com
 DOMAIN-SUFFIX, tencentcloudmarket.com
 DOMAIN-SUFFIX, tencentcloudns.com
 DOMAIN-SUFFIX, tencentcloudsec.com
@@ -9900,6 +9903,7 @@ DOMAIN-SUFFIX, tencenteiam.com
 DOMAIN-SUFFIX, tencentelasticsearch.com
 DOMAIN-SUFFIX, tencentid.com
 DOMAIN-SUFFIX, tencentidentity.com
+DOMAIN-SUFFIX, tencentmaas.com
 DOMAIN-SUFFIX, tencentproxy.com
 DOMAIN-SUFFIX, tencentrio.com
 DOMAIN-SUFFIX, tencenttid.com
@@ -10571,7 +10575,6 @@ DOMAIN-SUFFIX, twitpic.com
 DOMAIN-SUFFIX, twitter.biz
 DOMAIN-SUFFIX, twitter.com
 DOMAIN-SUFFIX, twitter.jp
-DOMAIN-SUFFIX, twitter.map.fastly.net
 DOMAIN-SUFFIX, twittercommunity.com
 DOMAIN-SUFFIX, twitterflightschool.com
 DOMAIN-SUFFIX, twitterinc.com
@@ -10584,6 +10587,9 @@ DOMAIN-SUFFIX, twvid.com
 DOMAIN-SUFFIX, vine.co
 DOMAIN-SUFFIX, x.com
 
+DOMAIN-SUFFIX, twitter.map.fastly.net
+
+DOMAIN, ads-api.twitter.com
 DOMAIN, o30969.ingest.us.sentry.io
 
 DOMAIN-SUFFIX, unity.com
@@ -11327,7 +11333,6 @@ DOMAIN-SUFFIX, realsrv.com
 DOMAIN-SUFFIX, s4yxaqyq95.com
 DOMAIN-SUFFIX, shhs-ydd8x2.yjrmss.cn
 DOMAIN-SUFFIX, ssp.api.tappx.com
-DOMAIN-SUFFIX, static.hotjar.com
 DOMAIN-SUFFIX, static.javhd.com
 DOMAIN-SUFFIX, tm-banners.gamingadult.com
 DOMAIN-SUFFIX, trafficfactory.biz
@@ -11351,9 +11356,6 @@ DOMAIN-SUFFIX, pbmp.ali213.net
 # AppLovin
 DOMAIN-SUFFIX, applovin.com
 DOMAIN-SUFFIX, applvn.com
-
-# AppsFlyer
-DOMAIN-SUFFIX, appsflyersdk.com
 
 # hiido
 DOMAIN-SUFFIX, mlog.hiido.com
@@ -11440,19 +11442,38 @@ DOMAIN-SUFFIX, sensors.umetrip.com.cn
 DOMAIN-SUFFIX, pub.network
 
 # This file contains domains for software telemetry, error reporting and diagnostics.
-# Beijing Danmu Network Technology Co., Ltd.
 
-DOMAIN-SUFFIX, ac.fun
-DOMAIN-SUFFIX, acfun.cn
-DOMAIN-SUFFIX, acfun.net
-DOMAIN-SUFFIX, acfunchina.cn
-DOMAIN-SUFFIX, acfunchina.com
-DOMAIN-SUFFIX, acfunchina.net
-DOMAIN-SUFFIX, aixifan.com
+## Telemetry service providers
+# 北京易数科技
+DOMAIN-SUFFIX, datayi.cn
+DOMAIN-SUFFIX, gio.ren
+DOMAIN-SUFFIX, giocdn.com
+DOMAIN-SUFFIX, growin.cn
+DOMAIN-SUFFIX, growingio.cn
+DOMAIN-SUFFIX, growingio.com
 
-# Ads/tracking
-DOMAIN, apilog-web.acfun.cn
+DOMAIN-SUFFIX, segment.com
+DOMAIN-SUFFIX, segment.io
+DOMAIN-SUFFIX, segmenthub.com
+DOMAIN-SUFFIX, segmentify.com
 
+DOMAIN-SUFFIX, getsentry.com
+DOMAIN-SUFFIX, sentry.dev
+DOMAIN-SUFFIX, sentry.io
+DOMAIN-SUFFIX, sentry-cdn.com
+
+
+DOMAIN-SUFFIX, 51.la
+DOMAIN-SUFFIX, appsflyer.com
+DOMAIN-SUFFIX, appsflyersdk.com
+DOMAIN-SUFFIX, bugsnag.com
+DOMAIN-SUFFIX, flurry.com
+DOMAIN-SUFFIX, freshmarketer.com
+DOMAIN-SUFFIX, hotjar.com
+DOMAIN-SUFFIX, luckyorange.com
+DOMAIN-SUFFIX, mouseflow.com
+
+## Internal telemetry
 # https://github.com/v2fly/domain-list-community/issues/2394#issuecomment-2632716166
 # This data source is meant to crack the license-validating of the Adobe software,
 # which is no longer the interest of this project. One of the maintainers (@IceCodeNew)
@@ -11945,6 +11966,10 @@ DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
 DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
 DOMAIN-SUFFIX, registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+DOMAIN-SUFFIX, cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX, dashscope.aliyuncs.com
+
 # Ads/tracking
 DOMAIN-SUFFIX, acjs.aliyun.com
 DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com
@@ -12388,120 +12413,6 @@ DOMAIN-SUFFIX, tns.simba.taobao.com
 DOMAIN-SUFFIX, track.lc.quark.cn
 DOMAIN-SUFFIX, v6-adashx.ut.taobao.com
 
-DOMAIN-SUFFIX, alibabadns.com
-DOMAIN-SUFFIX, alicdn.com
-DOMAIN-SUFFIX, alicloudapi.com
-DOMAIN-SUFFIX, alicloudccp.com
-DOMAIN-SUFFIX, alidayu.com
-DOMAIN-SUFFIX, alidns.com
-DOMAIN-SUFFIX, aligfwaf.com
-DOMAIN-SUFFIX, alikunlun.com
-DOMAIN-SUFFIX, alikunlun.net
-DOMAIN-SUFFIX, aliyun-inc.com
-DOMAIN-SUFFIX, aliyun-iot-share.com
-DOMAIN-SUFFIX, aliyun.com
-DOMAIN-SUFFIX, aliyuncdn.com
-DOMAIN-SUFFIX, aliyuncdn.net
-DOMAIN-SUFFIX, aliyunfile.com
-DOMAIN-SUFFIX, aliyunidaas.com
-DOMAIN-SUFFIX, aliyunpds.com
-DOMAIN-SUFFIX, cdngslb.com
-DOMAIN-SUFFIX, fcapp.run
-DOMAIN-SUFFIX, hichina.com
-DOMAIN-SUFFIX, ica-alliance.org
-DOMAIN-SUFFIX, kunlunaq.com
-DOMAIN-SUFFIX, kunlunar.com
-DOMAIN-SUFFIX, kunlunca.com
-DOMAIN-SUFFIX, kunluncan.com
-DOMAIN-SUFFIX, kunlunea.com
-DOMAIN-SUFFIX, kunlungem.com
-DOMAIN-SUFFIX, kunlungr.com
-DOMAIN-SUFFIX, kunlunhuf.com
-DOMAIN-SUFFIX, kunlunle.com
-DOMAIN-SUFFIX, kunlunli.com
-DOMAIN-SUFFIX, kunlunno.com
-DOMAIN-SUFFIX, kunlunpi.com
-DOMAIN-SUFFIX, kunlunra.com
-DOMAIN-SUFFIX, kunlunsa.com
-DOMAIN-SUFFIX, kunlunsc.com
-DOMAIN-SUFFIX, kunlunsl.com
-DOMAIN-SUFFIX, kunlunso.com
-DOMAIN-SUFFIX, kunlunta.com
-DOMAIN-SUFFIX, kunlunvi.com
-DOMAIN-SUFFIX, kunlunwe.com
-DOMAIN-SUFFIX, mxhichina.com
-DOMAIN-SUFFIX, myalicdn.com
-
-#869 #882 aliyuncs.com
-DOMAIN-SUFFIX, ap-southeast-1.aliyuncs.com
-DOMAIN-SUFFIX, cn-beijing.aliyuncs.com
-DOMAIN-SUFFIX, cn-chengdu.aliyuncs.com
-DOMAIN-SUFFIX, cn-guangzhou.aliyuncs.com
-DOMAIN-SUFFIX, cn-hangzhou.aliyuncs.com
-DOMAIN-SUFFIX, cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX, cn-shanghai.aliyuncs.com
-DOMAIN-SUFFIX, hotfix-api.aliyuncs.com
-DOMAIN-SUFFIX, log-global.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-northeast-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-northeast-2.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-south-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-2.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-3.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-5.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-6.aliyuncs.com
-DOMAIN-SUFFIX, oss-ap-southeast-7.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-beijing.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-chengdu.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-guangzhou.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-hangzhou.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-heyuan.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-hongkong.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-huhehaote.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-nanjing.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-qingdao.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-shanghai.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-shenzhen.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-wulanchabu.aliyuncs.com
-DOMAIN-SUFFIX, oss-cn-zhangjiakou.aliyuncs.com
-DOMAIN-SUFFIX, oss-enet.aliyuncs.com
-DOMAIN-SUFFIX, oss-eu-central-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-eu-west-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-me-east-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
-DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
-DOMAIN-SUFFIX, registry.aliyuncs.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, acjs.aliyun.com
-DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com
-DOMAIN-SUFFIX, adash.man.aliyuncs.com
-DOMAIN-SUFFIX, alimama.alicdn.com
-DOMAIN-SUFFIX, atanx.alicdn.com
-DOMAIN-SUFFIX, atanx2.alicdn.com
-DOMAIN-SUFFIX, baichuan-sdk.alicdn.com
-DOMAIN-SUFFIX, nbsdk-baichuan.alicdn.com
-DOMAIN-SUFFIX, tce.alicdn.com
-
-DOMAIN-SUFFIX, a-map.cn
-DOMAIN-SUFFIX, a-map.co
-DOMAIN-SUFFIX, a-map.link
-DOMAIN-SUFFIX, a-map.vip
-DOMAIN-SUFFIX, acloudrender.com
-DOMAIN-SUFFIX, amap.com
-DOMAIN-SUFFIX, amap.net
-DOMAIN-SUFFIX, amapauto.com
-DOMAIN-SUFFIX, anav.com
-DOMAIN-SUFFIX, autonavi.com
-DOMAIN-SUFFIX, gaode.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, adashx.ut.amap.com
-DOMAIN-SUFFIX, dualstack-logs.amap.com
-DOMAIN-SUFFIX, logs.amap.com
-DOMAIN-SUFFIX, optimus-ads.amap.com
-DOMAIN-SUFFIX, v6-adashx.ut.amap.com
-
 # https://github.com/v2fly/domain-list-community/pull/3997
 DOMAIN-SUFFIX, amplitude.com
 DOMAIN-SUFFIX, api-secure.amplitude.com
@@ -12533,177 +12444,11 @@ DOMAIN-SUFFIX, avito.tech
 
 DOMAIN, stats.avito.ru
 
-# All .azure domains
-DOMAIN-SUFFIX, azure
-
-# Note: some 21Vianet (世纪互联) domains are taken from:
-# https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges-21vianet?view=o365-worldwide
-
-DOMAIN-SUFFIX, 21vbc.com
-DOMAIN-SUFFIX, 21vbluecloud.com
-DOMAIN-SUFFIX, 21vbluecloud.net
-DOMAIN-SUFFIX, aadrm.cn
-DOMAIN-SUFFIX, aadrm.com
-DOMAIN-SUFFIX, aggresmart.com
-DOMAIN-SUFFIX, apihub-internal.cn
-DOMAIN-SUFFIX, appserviceenvironment.cn
-DOMAIN-SUFFIX, azcrmc-test.cn
-DOMAIN-SUFFIX, azcrmc.cn
-DOMAIN-SUFFIX, azk8s.cn
-DOMAIN-SUFFIX, aznbcontent.cn
-DOMAIN-SUFFIX, aztask.cn
-DOMAIN-SUFFIX, azure-api.cn
-DOMAIN-SUFFIX, azure-api.net
-DOMAIN-SUFFIX, azure-apihub.cn
-DOMAIN-SUFFIX, azure-automation.cn
-DOMAIN-SUFFIX, azure-connectedvehicles-stage.cn
-DOMAIN-SUFFIX, azure-connectedvehicles.cn
-DOMAIN-SUFFIX, azure-devices-int.net
-DOMAIN-SUFFIX, azure-devices-provisioning.cn
-DOMAIN-SUFFIX, azure-devices.cn
-DOMAIN-SUFFIX, azure-devices.net
-DOMAIN-SUFFIX, azure-mobile.cn
-DOMAIN-SUFFIX, azure-mobile.net
-DOMAIN-SUFFIX, azure-sphere.com
-DOMAIN-SUFFIX, azure-test.net
-DOMAIN-SUFFIX, azure.cn
-DOMAIN-SUFFIX, azure.com
-DOMAIN-SUFFIX, azure.net
-DOMAIN-SUFFIX, azurecomcdn.net
-DOMAIN-SUFFIX, azurecomm.net
-DOMAIN-SUFFIX, azurecontainer.io
-DOMAIN-SUFFIX, azurecosmos.net
-DOMAIN-SUFFIX, azurecosmosdb.com
-DOMAIN-SUFFIX, azurecosmosdb.info
-DOMAIN-SUFFIX, azurecosmosdb.net
-DOMAIN-SUFFIX, azurecr-test.cn
-DOMAIN-SUFFIX, azurecr.cn
-DOMAIN-SUFFIX, azuredatabricks.net
-DOMAIN-SUFFIX, azuredevopslaunch.com
-DOMAIN-SUFFIX, azuredigitaltwin.com
-DOMAIN-SUFFIX, azuredigitaltwins.com
-DOMAIN-SUFFIX, azuredigitaltwins.net
-DOMAIN-SUFFIX, azuredns-prd.info
-DOMAIN-SUFFIX, azuredns-prd.org
-DOMAIN-SUFFIX, azureedge-test.net
-DOMAIN-SUFFIX, azureedge.net
-DOMAIN-SUFFIX, azureedge.us
-DOMAIN-SUFFIX, azurefd.net
-DOMAIN-SUFFIX, azurehdinsight.cn
-DOMAIN-SUFFIX, azureiotcentral.com
-DOMAIN-SUFFIX, azureiotsolutions.com
-DOMAIN-SUFFIX, azureiotsuite.cn
-DOMAIN-SUFFIX, azureiotsuite.com
-DOMAIN-SUFFIX, azuremresolver.cn
-DOMAIN-SUFFIX, azureplanetscale.info
-DOMAIN-SUFFIX, azureplanetscale.net
-DOMAIN-SUFFIX, azureprivatedns.cn
-DOMAIN-SUFFIX, azurerms.cn
-DOMAIN-SUFFIX, azuresandbox.cn
-DOMAIN-SUFFIX, azureserviceprofiler.com
-DOMAIN-SUFFIX, azuresmartspaces.net
-DOMAIN-SUFFIX, azurestackvalidation.com
-DOMAIN-SUFFIX, azurestaticapps.net
-DOMAIN-SUFFIX, azurewebsites.net
-DOMAIN-SUFFIX, b2clogin.cn
-DOMAIN-SUFFIX, b3itech.cn
-DOMAIN-SUFFIX, blueaggrestore.com
-DOMAIN-SUFFIX, bluecloudprod.com
-DOMAIN-SUFFIX, botframework.com
-DOMAIN-SUFFIX, cegid-cloud.cn
-DOMAIN-SUFFIX, chinacloud-mobile.cn
-DOMAIN-SUFFIX, chinacloudapi.cn
-DOMAIN-SUFFIX, chinacloudapp.cn
-DOMAIN-SUFFIX, chinacloudsites.cn
-DOMAIN-SUFFIX, cosmosdb.info
-DOMAIN-SUFFIX, cosmosdb.net
-DOMAIN-SUFFIX, devopsms.com
-DOMAIN-SUFFIX, gotcosmos.com
-DOMAIN-SUFFIX, hdinsightservices.cn
-DOMAIN-SUFFIX, in.applicationinsights.azure.com
-DOMAIN-SUFFIX, management-azure-devices-int.net
-DOMAIN-SUFFIX, management-azure-devices-provisioning.cn
-DOMAIN-SUFFIX, management-azure-devices.cn
-DOMAIN-SUFFIX, management-azure-devices.net
-DOMAIN-SUFFIX, mcchcdn.com
-DOMAIN-SUFFIX, mgmt-azure-api.cn
-DOMAIN-SUFFIX, microsoftazuread-sso.com
-DOMAIN-SUFFIX, microsoftazuresponsorships.com
-DOMAIN-SUFFIX, microsoftazurestatus.cn
-DOMAIN-SUFFIX, microsofteca.com
-DOMAIN-SUFFIX, microsoftiotcentral.com
-DOMAIN-SUFFIX, microsoftmetrics.cn
-DOMAIN-SUFFIX, mncmsidlab1.cn
-DOMAIN-SUFFIX, msappproxy.cn
-DOMAIN-SUFFIX, mschcdn.com
-DOMAIN-SUFFIX, msftcloudes.cn
-DOMAIN-SUFFIX, msidentity.cn
-DOMAIN-SUFFIX, msidlabpbmc.cn
-DOMAIN-SUFFIX, msn.net
-DOMAIN-SUFFIX, playfab.com
-DOMAIN-SUFFIX, playfabapi.com
-DOMAIN-SUFFIX, serverlesslibrary.net
-DOMAIN-SUFFIX, sovcloud-mx.cn
-DOMAIN-SUFFIX, sovcloud-static.cn
-DOMAIN-SUFFIX, sovcloud-usercontent.cn
-DOMAIN-SUFFIX, sovcloud.cn
-DOMAIN-SUFFIX, trafficmanager.cn
-DOMAIN-SUFFIX, trafficmanager.net
-DOMAIN-SUFFIX, trustcenter.cn
-DOMAIN-SUFFIX, tryfunctions.com
-DOMAIN-SUFFIX, windowsazure.cn
-DOMAIN-SUFFIX, windowsazure.com
-DOMAIN-SUFFIX, windowsazurestatus.cn
-
-# regexp:.+\.azchcdn[a-s]\.com$
-DOMAIN-SUFFIX, azchcdna.com
-DOMAIN-SUFFIX, azchcdnb.com
-DOMAIN-SUFFIX, azchcdnc.com
-DOMAIN-SUFFIX, azchcdnd.com
-DOMAIN-SUFFIX, azchcdne.com
-DOMAIN-SUFFIX, azchcdnf.com
-DOMAIN-SUFFIX, azchcdng.com
-DOMAIN-SUFFIX, azchcdnh.com
-DOMAIN-SUFFIX, azchcdni.com
-DOMAIN-SUFFIX, azchcdnj.com
-DOMAIN-SUFFIX, azchcdnk.com
-DOMAIN-SUFFIX, azchcdnl.com
-DOMAIN-SUFFIX, azchcdnm.com
-DOMAIN-SUFFIX, azchcdnn.com
-DOMAIN-SUFFIX, azchcdno.com
-DOMAIN-SUFFIX, azchcdnp.com
-DOMAIN-SUFFIX, azchcdnq.com
-DOMAIN-SUFFIX, azchcdnr.com
-DOMAIN-SUFFIX, azchcdns.com
-
-DOMAIN, azure.microsoft.com
-DOMAIN, azuremarketplace.microsoft.com
-DOMAIN, dc.applicationinsights.azure.com
-DOMAIN, live.applicationinsights.azure.com
-
-# Azure DNS
-DOMAIN-SUFFIX, azure-dns.cn
-DOMAIN-SUFFIX, azure-dns.com
-DOMAIN-SUFFIX, azure-dns.info
-DOMAIN-SUFFIX, azure-dns.net
-DOMAIN-SUFFIX, azure-dns.org
-
-# regexp:.+\.azure-dns-([1-9]|10)\.cn$
-DOMAIN-SUFFIX, azure-dns-1.cn
-DOMAIN-SUFFIX, azure-dns-2.cn
-DOMAIN-SUFFIX, azure-dns-3.cn
-DOMAIN-SUFFIX, azure-dns-4.cn
-DOMAIN-SUFFIX, azure-dns-5.cn
-DOMAIN-SUFFIX, azure-dns-6.cn
-DOMAIN-SUFFIX, azure-dns-7.cn
-DOMAIN-SUFFIX, azure-dns-8.cn
-DOMAIN-SUFFIX, azure-dns-9.cn
-DOMAIN-SUFFIX, azure-dns-10.cn
-
 # All .baidu domains
 DOMAIN-SUFFIX, baidu
 
 DOMAIN-SUFFIX, 91.com
+DOMAIN-SUFFIX, aipage.cn
 DOMAIN-SUFFIX, aipage.com
 DOMAIN-SUFFIX, antpcdn.com
 DOMAIN-SUFFIX, apollo.auto
@@ -12719,6 +12464,7 @@ DOMAIN-SUFFIX, baidubcr.com
 DOMAIN-SUFFIX, baiducontent.com
 DOMAIN-SUFFIX, baidupcs.com
 DOMAIN-SUFFIX, baidustatic.com
+DOMAIN-SUFFIX, baiduyijian.com
 DOMAIN-SUFFIX, baiduyuncdn.cn
 DOMAIN-SUFFIX, baiduyuncdn.com
 DOMAIN-SUFFIX, baiduyuncdn.net
@@ -12728,6 +12474,7 @@ DOMAIN-SUFFIX, bce-cdn.cn
 DOMAIN-SUFFIX, bce-cdn.com
 DOMAIN-SUFFIX, bce-cdn.net
 DOMAIN-SUFFIX, bcebos.com
+DOMAIN-SUFFIX, bcehost.com
 DOMAIN-SUFFIX, bcelive.com
 DOMAIN-SUFFIX, bdcloudapi.com
 DOMAIN-SUFFIX, bdimg.com
@@ -12740,6 +12487,7 @@ DOMAIN-SUFFIX, bdydns.cn
 DOMAIN-SUFFIX, bdydns.com
 DOMAIN-SUFFIX, bdydns.net
 DOMAIN-SUFFIX, chuanke.com
+DOMAIN-SUFFIX, cysuo.com
 DOMAIN-SUFFIX, dlnel.com
 DOMAIN-SUFFIX, dlnel.org
 DOMAIN-SUFFIX, duapp.com
@@ -12877,6 +12625,7 @@ DOMAIN-SUFFIX, building.fun
 DOMAIN-SUFFIX, instreet.com
 DOMAIN-SUFFIX, doubao-dev.com
 DOMAIN-SUFFIX, doubao.com
+DOMAIN-SUFFIX, doubao.link
 DOMAIN-SUFFIX, doubaoapps.com
 DOMAIN-SUFFIX, doubaocdn.com
 DOMAIN-SUFFIX, hi-butterfly.cn
@@ -13172,6 +12921,10 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com
 
 # 北京引力弹弓科技有限公司 京ICP备2024062284号
@@ -13749,7 +13502,9 @@ DOMAIN-SUFFIX, vlabvod.com
 # CapCut
 DOMAIN-SUFFIX, capcut.cn
 DOMAIN-SUFFIX, capcut.com
+DOMAIN-SUFFIX, capcutapi.com
 DOMAIN-SUFFIX, capcutcdn-us.com
+DOMAIN-SUFFIX, capcutstatic.com
 
 # 今日头条
 DOMAIN-SUFFIX, toutiao.com
@@ -13894,19 +13649,6 @@ DOMAIN-SUFFIX, pglstatp-toutiao-b.com
 DOMAIN-SUFFIX, pglstatp-toutiao.com
 DOMAIN-SUFFIX, sf3-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX, shoppingads.cn
-
-DOMAIN-SUFFIX, 56xiniao.com
-DOMAIN-SUFFIX, cainiao-inc.com
-DOMAIN-SUFFIX, cainiao.com
-DOMAIN-SUFFIX, cainiao.com.cn
-DOMAIN-SUFFIX, cainiaoyizhan.com
-DOMAIN-SUFFIX, danniao.com
-DOMAIN-SUFFIX, dianwoda.cn
-DOMAIN-SUFFIX, dianwoda.com
-DOMAIN-SUFFIX, guoguo-app.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, v6-adashx.ut.cainiao.com
 
 DOMAIN-SUFFIX, 517lppz.com
 DOMAIN-SUFFIX, lppz.com
@@ -14522,30 +14264,6 @@ DOMAIN-SUFFIX, ads-api.duolingo.com
 DOMAIN-SUFFIX, analytics.vpc.duolingo.com
 DOMAIN-SUFFIX, metrics.duolingo.com
 
-DOMAIN-SUFFIX, dzen.ru
-
-# Ads and tracking
-DOMAIN-SUFFIX, log.dzen.ru
-DOMAIN-SUFFIX, ms.dzen.ru
-
-# CDN
-DOMAIN-SUFFIX, dzeninfra.ru
-
-DOMAIN-SUFFIX, doservice.com
-DOMAIN-SUFFIX, ele.me
-DOMAIN-SUFFIX, ele.to
-DOMAIN-SUFFIX, eleme.cn
-DOMAIN-SUFFIX, eleme.io
-DOMAIN-SUFFIX, elemecdn.cn
-DOMAIN-SUFFIX, elemecdn.com
-DOMAIN-SUFFIX, elenet.me
-DOMAIN-SUFFIX, fengniaojipei.net
-
-# Ads/tracking
-DOMAIN-SUFFIX, adashx.ut.ele.me
-DOMAIN-SUFFIX, h-adashx.ut.ele.me
-DOMAIN-SUFFIX, v6-adashx.ut.ele.me
-
 DOMAIN-SUFFIX, crashlytics.com
 DOMAIN-SUFFIX, firebase.com
 DOMAIN-SUFFIX, firebase.dev
@@ -14571,152 +14289,6 @@ DOMAIN, firebaselogging.googleapis.com
 DOMAIN, firebaseperusertopics-pa.googleapis.com
 DOMAIN, firebaseremoteconfig.googleapis.com
 DOMAIN, update.crashlytics.com
-
-DOMAIN-SUFFIX, activity-zhendingtech.com
-DOMAIN-SUFFIX, changdunovel.com
-DOMAIN-SUFFIX, fanqiecopyright.com
-DOMAIN-SUFFIX, fanqienovel.com
-DOMAIN-SUFFIX, fanqieopen.com
-DOMAIN-SUFFIX, fanqieopenpic.com
-DOMAIN-SUFFIX, fanqieopenstatic.com
-DOMAIN-SUFFIX, fanqieopenvod.com
-DOMAIN-SUFFIX, fanqiesdk.com
-DOMAIN-SUFFIX, fanqiesdkpic.com
-DOMAIN-SUFFIX, fanqiesdkstatic.com
-DOMAIN-SUFFIX, fanqiesdkvod.com
-DOMAIN-SUFFIX, fqnovel-op.com
-DOMAIN-SUFFIX, fqnovel.com
-DOMAIN-SUFFIX, fqnovelim.com
-DOMAIN-SUFFIX, fqnovelop.com
-DOMAIN-SUFFIX, fqnovelpic.com
-DOMAIN-SUFFIX, fqnovelstatic.com
-DOMAIN-SUFFIX, fqnovelvod.com
-DOMAIN-SUFFIX, fqopenplatform.com
-DOMAIN-SUFFIX, ihaohaoxuexi.com
-DOMAIN-SUFFIX, muyewx.com
-DOMAIN-SUFFIX, novelfm.com
-DOMAIN-SUFFIX, novelfmpic.com
-DOMAIN-SUFFIX, novelfmstatic.com
-DOMAIN-SUFFIX, novelfmvod.com
-DOMAIN-SUFFIX, qznovel.com
-DOMAIN-SUFFIX, qznovelpic.com
-DOMAIN-SUFFIX, qznovelstatic.com
-DOMAIN-SUFFIX, qznovelvod.com
-
-DOMAIN, p3-novel.byteimg.com
-DOMAIN, p6-novel.byteimg.com
-
-# Ads/tracking
-DOMAIN, ads3-normal-hl.zijieapi.com
-DOMAIN, ads3-normal.zijieapi.com
-DOMAIN, ads5-normal-hl.zijieapi.com
-DOMAIN, ads5-normal.zijieapi.com
-DOMAIN, log3-applog-hl.fqnovel.com
-DOMAIN, log3-applog.fqnovel.com
-DOMAIN, log5-applog-hl.fqnovel.com
-DOMAIN, log5-applog.fqnovel.com
-DOMAIN, p3-ad-sign.byteimg.com
-DOMAIN, p6-ad-sign.byteimg.com
-DOMAIN, p9-ad-sign.byteimg.com
-DOMAIN, rtlog3-applog-hl.fqnovel.com
-DOMAIN, rtlog3-applog.fqnovel.com
-DOMAIN, rtlog5-applog-hl.fqnovel.com
-DOMAIN, rtlog5-applog.fqnovel.com
-
-DOMAIN-SUFFIX, githubcopilot.com
-
-DOMAIN, copilot-proxy.githubusercontent.com
-DOMAIN, copilot-workspace.githubnext.com
-DOMAIN, production-copilot-host-westus.webpubsub.azure.com
-
-# Azure Blob Storage
-DOMAIN, copilotprodattachments.blob.core.windows.net
-
-# Telemetry
-DOMAIN, copilot-telemetry-service.githubusercontent.com
-DOMAIN, copilot-telemetry.githubusercontent.com
-
-DOMAIN-SUFFIX, npm.community
-DOMAIN-SUFFIX, npmjs.com
-DOMAIN-SUFFIX, npmjs.org
-
-
-DOMAIN-SUFFIX, atom.io
-DOMAIN-SUFFIX, dependabot.com
-DOMAIN-SUFFIX, gh.io
-DOMAIN-SUFFIX, ghcr.io
-DOMAIN-SUFFIX, ghe.com
-DOMAIN-SUFFIX, git.io
-DOMAIN-SUFFIX, github.ai
-DOMAIN-SUFFIX, github.blog
-DOMAIN-SUFFIX, github.career
-DOMAIN-SUFFIX, github.com
-DOMAIN-SUFFIX, github.community
-DOMAIN-SUFFIX, github.dev
-DOMAIN-SUFFIX, github.io
-DOMAIN-SUFFIX, githubapp.com
-DOMAIN-SUFFIX, githubassets.com
-DOMAIN-SUFFIX, githubhackathon.com
-DOMAIN-SUFFIX, githubnext.com
-DOMAIN-SUFFIX, githubpreview.dev
-DOMAIN-SUFFIX, githubstatus.com
-DOMAIN-SUFFIX, githubsupport.com
-DOMAIN-SUFFIX, githubuniverse.com
-DOMAIN-SUFFIX, githubusercontent.com
-DOMAIN-SUFFIX, myoctocat.com
-DOMAIN-SUFFIX, octocaptcha.com
-DOMAIN-SUFFIX, opensource.guide
-DOMAIN-SUFFIX, repo.new
-DOMAIN-SUFFIX, thegithubshop.com
-
-DOMAIN, github-api.arkoselabs.com
-
-# Amazon S3
-DOMAIN, github-cloud.s3.amazonaws.com
-DOMAIN, github-production-release-asset-2e65be.s3.amazonaws.com
-DOMAIN, github-production-repository-file-5c1aeb.s3.amazonaws.com
-DOMAIN, github-production-repository-image-32fea6.s3.amazonaws.com
-DOMAIN, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
-DOMAIN, github-production-user-asset-6210df.s3.amazonaws.com
-
-# Azure Blob Storage
-DOMAIN, productionresultssa0.blob.core.windows.net
-DOMAIN, productionresultssa1.blob.core.windows.net
-DOMAIN, productionresultssa2.blob.core.windows.net
-DOMAIN, productionresultssa3.blob.core.windows.net
-DOMAIN, productionresultssa4.blob.core.windows.net
-DOMAIN, productionresultssa5.blob.core.windows.net
-DOMAIN, productionresultssa6.blob.core.windows.net
-DOMAIN, productionresultssa7.blob.core.windows.net
-DOMAIN, productionresultssa8.blob.core.windows.net
-DOMAIN, productionresultssa9.blob.core.windows.net
-DOMAIN, productionresultssa10.blob.core.windows.net
-DOMAIN, productionresultssa11.blob.core.windows.net
-DOMAIN, productionresultssa12.blob.core.windows.net
-DOMAIN, productionresultssa13.blob.core.windows.net
-DOMAIN, productionresultssa14.blob.core.windows.net
-DOMAIN, productionresultssa15.blob.core.windows.net
-DOMAIN, productionresultssa16.blob.core.windows.net
-DOMAIN, productionresultssa17.blob.core.windows.net
-DOMAIN, productionresultssa18.blob.core.windows.net
-DOMAIN, productionresultssa19.blob.core.windows.net
-
-# Telemetry
-DOMAIN-SUFFIX, cafe.github.com
-DOMAIN-SUFFIX, collector.github.com
-
-DOMAIN-SUFFIX, githubcopilot.com
-
-DOMAIN, copilot-proxy.githubusercontent.com
-DOMAIN, copilot-workspace.githubnext.com
-DOMAIN, production-copilot-host-westus.webpubsub.azure.com
-
-# Azure Blob Storage
-DOMAIN, copilotprodattachments.blob.core.windows.net
-
-# Telemetry
-DOMAIN, copilot-telemetry-service.githubusercontent.com
-DOMAIN, copilot-telemetry.githubusercontent.com
 
 DOMAIN-SUFFIX, gog.com
 DOMAIN-SUFFIX, gog-services.com
@@ -14757,6 +14329,7 @@ DOMAIN-SUFFIX, honkaiimpact3.com
 
 # 星穹鐵道
 DOMAIN-SUFFIX, honkaistarrail.com
+DOMAIN-SUFFIX, starrails.com
 
 # 短網址
 DOMAIN-SUFFIX, hoyo.link
@@ -15565,6 +15138,7 @@ DOMAIN-SUFFIX, azurecosmosdb.info
 DOMAIN-SUFFIX, azurecosmosdb.net
 DOMAIN-SUFFIX, azurecr-test.cn
 DOMAIN-SUFFIX, azurecr.cn
+DOMAIN-SUFFIX, azurecr.io
 DOMAIN-SUFFIX, azuredatabricks.net
 DOMAIN-SUFFIX, azuredevopslaunch.com
 DOMAIN-SUFFIX, azuredigitaltwin.com
@@ -15607,7 +15181,7 @@ DOMAIN-SUFFIX, cosmosdb.net
 DOMAIN-SUFFIX, devopsms.com
 DOMAIN-SUFFIX, gotcosmos.com
 DOMAIN-SUFFIX, hdinsightservices.cn
-DOMAIN-SUFFIX, in.applicationinsights.azure.com
+DOMAIN-SUFFIX, int-azure-api.net
 DOMAIN-SUFFIX, management-azure-devices-int.net
 DOMAIN-SUFFIX, management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX, management-azure-devices.cn
@@ -15665,8 +15239,6 @@ DOMAIN-SUFFIX, azchcdns.com
 
 DOMAIN, azure.microsoft.com
 DOMAIN, azuremarketplace.microsoft.com
-DOMAIN, dc.applicationinsights.azure.com
-DOMAIN, live.applicationinsights.azure.com
 
 # Azure DNS
 DOMAIN-SUFFIX, azure-dns.cn
@@ -15686,6 +15258,9 @@ DOMAIN-SUFFIX, azure-dns-7.cn
 DOMAIN-SUFFIX, azure-dns-8.cn
 DOMAIN-SUFFIX, azure-dns-9.cn
 DOMAIN-SUFFIX, azure-dns-10.cn
+
+# Telemetry
+DOMAIN-SUFFIX, applicationinsights.azure.com
 
 # All .bing domains
 DOMAIN-SUFFIX, bing
@@ -15791,26 +15366,7 @@ DOMAIN, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN, github-production-user-asset-6210df.s3.amazonaws.com
 
 # Azure Blob Storage
-DOMAIN, productionresultssa0.blob.core.windows.net
-DOMAIN, productionresultssa1.blob.core.windows.net
-DOMAIN, productionresultssa2.blob.core.windows.net
-DOMAIN, productionresultssa3.blob.core.windows.net
-DOMAIN, productionresultssa4.blob.core.windows.net
-DOMAIN, productionresultssa5.blob.core.windows.net
-DOMAIN, productionresultssa6.blob.core.windows.net
-DOMAIN, productionresultssa7.blob.core.windows.net
-DOMAIN, productionresultssa8.blob.core.windows.net
-DOMAIN, productionresultssa9.blob.core.windows.net
-DOMAIN, productionresultssa10.blob.core.windows.net
-DOMAIN, productionresultssa11.blob.core.windows.net
-DOMAIN, productionresultssa12.blob.core.windows.net
-DOMAIN, productionresultssa13.blob.core.windows.net
-DOMAIN, productionresultssa14.blob.core.windows.net
-DOMAIN, productionresultssa15.blob.core.windows.net
-DOMAIN, productionresultssa16.blob.core.windows.net
-DOMAIN, productionresultssa17.blob.core.windows.net
-DOMAIN, productionresultssa18.blob.core.windows.net
-DOMAIN, productionresultssa19.blob.core.windows.net
+URL-REGEX, ^productionresultssa\d+\.blob\.core\.windows\.net$
 
 # Telemetry
 DOMAIN-SUFFIX, cafe.github.com
@@ -16282,6 +15838,7 @@ DOMAIN-SUFFIX, vsallin.net
 DOMAIN-SUFFIX, wbd.ms
 DOMAIN-SUFFIX, what-fan.net
 DOMAIN-SUFFIX, windows-int.net
+DOMAIN-SUFFIX, windows-ppe.net
 DOMAIN-SUFFIX, windows.com
 DOMAIN-SUFFIX, windows.net
 DOMAIN-SUFFIX, windows.nl
@@ -16369,88 +15926,6 @@ DOMAIN, vlportal.download.prss.microsoft.com
 DOMAIN, volic.download.prss.microsoft.com
 DOMAIN, vz.download.prss.microsoft.com
 DOMAIN, windbg.download.prss.microsoft.com
-
-DOMAIN-SUFFIX, adaptivecards.io
-DOMAIN-SUFFIX, api-extractor.com
-DOMAIN-SUFFIX, apisof.net
-DOMAIN-SUFFIX, appcenter.ms
-DOMAIN-SUFFIX, blazor.net
-DOMAIN-SUFFIX, botframework.com
-DOMAIN-SUFFIX, codethemicrobit.com
-DOMAIN-SUFFIX, devopsassessment.net
-DOMAIN-SUFFIX, dot.net
-DOMAIN-SUFFIX, gamesstack.com
-DOMAIN-SUFFIX, graphengine.io
-DOMAIN-SUFFIX, insiderdevtour.com
-DOMAIN-SUFFIX, jwt.ms
-DOMAIN-SUFFIX, microbit.org
-DOMAIN-SUFFIX, microsoftadc.com
-DOMAIN-SUFFIX, microsoftgamestack.com
-DOMAIN-SUFFIX, microsoftiotinsiderlabs.com
-DOMAIN-SUFFIX, microsoftreactor.cn
-DOMAIN-SUFFIX, microsoftreactor.com.cn
-DOMAIN-SUFFIX, microsoftreactor.info
-DOMAIN-SUFFIX, microsoftreactor.net
-DOMAIN-SUFFIX, microsoftreactor.org
-DOMAIN-SUFFIX, microsoftsilverlight.com
-DOMAIN-SUFFIX, microsoftsilverlight.net
-DOMAIN-SUFFIX, microsoftsilverlight.org
-DOMAIN-SUFFIX, microsoftsqlserver.com
-DOMAIN-SUFFIX, mmdnn.com
-DOMAIN-SUFFIX, mono-project.com
-DOMAIN-SUFFIX, msdn.com
-DOMAIN-SUFFIX, msinnovationchallenge.com
-DOMAIN-SUFFIX, mspairlift.com
-DOMAIN-SUFFIX, msropendata.com
-DOMAIN-SUFFIX, nuget.org
-DOMAIN-SUFFIX, nugettest.org
-DOMAIN-SUFFIX, opentranslatorstothings.org
-DOMAIN-SUFFIX, poshtestgallery.com
-DOMAIN-SUFFIX, pwabuilder.com
-DOMAIN-SUFFIX, reactorms.com.cn
-DOMAIN-SUFFIX, sankie.net
-DOMAIN-SUFFIX, sqlserveronlinux.com
-DOMAIN-SUFFIX, timelinestoryteller.com
-DOMAIN-SUFFIX, uwpcommunitytoolkit.com
-DOMAIN-SUFFIX, vfsforgit.com
-DOMAIN-SUFFIX, vfsforgit.org
-DOMAIN-SUFFIX, visualstudio-staging.com
-DOMAIN-SUFFIX, visualstudio.co
-DOMAIN-SUFFIX, visualstudio.co.uk
-DOMAIN-SUFFIX, visualstudio.com
-DOMAIN-SUFFIX, visualstudio.eu
-DOMAIN-SUFFIX, visualstudio.net
-DOMAIN-SUFFIX, vsassets.io
-DOMAIN-SUFFIX, vscode-cdn.net
-DOMAIN-SUFFIX, vscode-unpkg.net
-DOMAIN-SUFFIX, vscode-webview.net
-DOMAIN-SUFFIX, vscode.dev
-DOMAIN-SUFFIX, vscodeedu.app
-DOMAIN-SUFFIX, vscodeedu.com
-DOMAIN-SUFFIX, xamarin.com
-
-DOMAIN, az764295.vo.msecnd.net
-DOMAIN, bingsettingssearch.trafficmanager.net
-DOMAIN, builds.dotnet.microsoft.com
-DOMAIN, dc.services.visualstudio.com
-DOMAIN, default.exp-tas.com
-DOMAIN, developer.microsoft.com
-DOMAIN, dotnetcli.trafficmanager.net
-DOMAIN, download.visualstudio.microsoft.com
-DOMAIN, dtlgalleryint.cloudapp.net
-DOMAIN, packages.microsoft.com
-DOMAIN, poshtestgallery.cloudapp.net
-DOMAIN, psg-int-centralus.cloudapp.net
-DOMAIN, psg-int-eastus.cloudapp.net
-DOMAIN, rink.hockeyapp.net
-DOMAIN, rt.services.visualstudio.com
-DOMAIN, sundry-star-net-geo.trafficmanager.net
-DOMAIN, vscode-sync-insiders.trafficmanager.net
-DOMAIN, vscode-sync.trafficmanager.net
-DOMAIN, vscode.blob.core.windows.net
-DOMAIN, vscode.download.prss.microsoft.com
-DOMAIN, vscode.search.windows.net
-DOMAIN, vsmarketplacebadge.apphb.com
 
 # 米哈游
 DOMAIN-SUFFIX, mhystatic.com
@@ -16601,30 +16076,6 @@ DOMAIN, ads.mozilla.org
 # Telemetry
 DOMAIN, incoming.telemetry.mozilla.org
 DOMAIN, incoming-telemetry.thunderbird.net
-
-DOMAIN-SUFFIX, microsoftnews.cc
-DOMAIN-SUFFIX, microsoftnews.cn
-DOMAIN-SUFFIX, microsoftnews.com
-DOMAIN-SUFFIX, microsoftnews.net
-DOMAIN-SUFFIX, microsoftnews.org
-DOMAIN-SUFFIX, microsoftnewsforkids.com
-DOMAIN-SUFFIX, microsoftnewsforkids.net
-DOMAIN-SUFFIX, microsoftnewsforkids.org
-DOMAIN-SUFFIX, microsoftnewskids.com
-DOMAIN-SUFFIX, microsoftnewskids.net
-DOMAIN-SUFFIX, microsoftnewskids.org
-DOMAIN-SUFFIX, msn.cn
-DOMAIN-SUFFIX, msn.com
-DOMAIN-SUFFIX, msnewskids.com
-DOMAIN-SUFFIX, msnewskids.net
-DOMAIN-SUFFIX, msnewskids.org
-DOMAIN-SUFFIX, msnkids.com
-DOMAIN-SUFFIX, microsoftstart.com
-DOMAIN-SUFFIX, start.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, browser.events.data.msn.cn
-DOMAIN-SUFFIX, browser.events.data.msn.com
 
 DOMAIN-SUFFIX, 126.com
 DOMAIN-SUFFIX, 126.link
@@ -17240,43 +16691,6 @@ DOMAIN-SUFFIX, sbertech.ru
 DOMAIN-SUFFIX, zvuk-b2b.com
 DOMAIN-SUFFIX, zvuk.com
 
-DOMAIN-SUFFIX, bps-sberbank.by
-DOMAIN-SUFFIX, sber-bank.by
-DOMAIN-SUFFIX, sber.ru
-DOMAIN-SUFFIX, sberbank.com
-DOMAIN-SUFFIX, sberbank.ru
-DOMAIN-SUFFIX, sbrf.ru
-
-# NCO ЮMoney
-DOMAIN-SUFFIX, yookassa.ru
-DOMAIN-SUFFIX, yoomoney.ru
-
-# Sber Spasibo (loyalty service)
-DOMAIN-SUFFIX, cplsb.ru
-DOMAIN-SUFFIX, sberspasibo.ru
-DOMAIN-SUFFIX, spasibo.digital
-DOMAIN-SUFFIX, spasibo.market
-DOMAIN-SUFFIX, spasibobonus.ru
-DOMAIN-SUFFIX, spasibosb.ru
-DOMAIN-SUFFIX, spasibosberbank.ru
-
-DOMAIN-SUFFIX, ads.sber.ru
-DOMAIN-SUFFIX, clickstream.sberbank.ru
-DOMAIN, visor.sberbank.ru
-
-# 书旗/阿里文学
-DOMAIN-SUFFIX, 11222.cn
-DOMAIN-SUFFIX, aliwx.com.cn
-DOMAIN-SUFFIX, aliwx.net
-DOMAIN-SUFFIX, ishuqi.com
-DOMAIN-SUFFIX, newstjk.com
-DOMAIN-SUFFIX, shuqi.com
-DOMAIN-SUFFIX, shuqiapi.com
-DOMAIN-SUFFIX, shuqiread.com
-DOMAIN-SUFFIX, shuqireader.com
-DOMAIN-SUFFIX, shuqistat.com
-DOMAIN-SUFFIX, sqreader.com
-
 # TLDs
 DOMAIN-SUFFIX, sina
 DOMAIN-SUFFIX, weibo
@@ -17552,6 +16966,7 @@ DOMAIN-SUFFIX, tencentcloud-aiot.com
 DOMAIN-SUFFIX, tencentcloudapi.com
 DOMAIN-SUFFIX, tencentcloudclub.com
 DOMAIN-SUFFIX, tencentcloudcr.com
+DOMAIN-SUFFIX, tencentcloudmaas.com
 DOMAIN-SUFFIX, tencentcloudmarket.com
 DOMAIN-SUFFIX, tencentcloudns.com
 DOMAIN-SUFFIX, tencentcloudsec.com
@@ -17570,6 +16985,7 @@ DOMAIN-SUFFIX, tencenteiam.com
 DOMAIN-SUFFIX, tencentelasticsearch.com
 DOMAIN-SUFFIX, tencentid.com
 DOMAIN-SUFFIX, tencentidentity.com
+DOMAIN-SUFFIX, tencentmaas.com
 DOMAIN-SUFFIX, tencentproxy.com
 DOMAIN-SUFFIX, tencentrio.com
 DOMAIN-SUFFIX, tencenttid.com
@@ -18222,130 +17638,6 @@ DOMAIN-SUFFIX, trace.qq.com
 DOMAIN-SUFFIX, ugdtimg.com
 DOMAIN-SUFFIX, wit.qq.com
 
-# 腾讯 云原生构建
-DOMAIN-SUFFIX, cnb.cool
-DOMAIN-SUFFIX, cnb.space
-
-DOMAIN-SUFFIX, coding.me
-DOMAIN-SUFFIX, coding.net
-
-
-DOMAIN-SUFFIX, openmidas.com
-DOMAIN-SUFFIX, qq.design
-DOMAIN-SUFFIX, qqgamedesign.com
-DOMAIN-SUFFIX, tencent-cloud.cn
-DOMAIN-SUFFIX, tencent-cloud.com
-DOMAIN-SUFFIX, tencent.design
-DOMAIN-SUFFIX, tencentcloud.com
-DOMAIN-SUFFIX, tjstats.com
-DOMAIN-SUFFIX, wegamedeveloper.com
-DOMAIN-SUFFIX, weixinbridge.com
-DOMAIN-SUFFIX, weui.io
-
-# Ads/tracking
-DOMAIN-SUFFIX, badjs.weixinbridge.com
-
-# 腾讯音乐娱乐集团/TME
-DOMAIN-SUFFIX, fanxingliveshow.com
-DOMAIN-SUFFIX, kgimg.com
-DOMAIN-SUFFIX, kglink.cn
-DOMAIN-SUFFIX, ktv.com
-DOMAIN-SUFFIX, kugoo.com
-DOMAIN-SUFFIX, kugou.com
-DOMAIN-SUFFIX, kugou.net
-DOMAIN-SUFFIX, kugouaudio.com
-DOMAIN-SUFFIX, kugouipv6.com
-DOMAIN-SUFFIX, kugoukid.com
-DOMAIN-SUFFIX, kugouliveshow.com
-DOMAIN-SUFFIX, kugouringtone.com
-DOMAIN-SUFFIX, kugousenior.com
-DOMAIN-SUFFIX, kugoustore.com
-DOMAIN-SUFFIX, kugouvoice.com
-DOMAIN-SUFFIX, kugouyouth.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, ads.service.kugou.com
-DOMAIN-SUFFIX, adserviceretry.kglink.cn
-DOMAIN-SUFFIX, adserviceretry.kugou.com
-
-DOMAIN-SUFFIX, koowo.cn
-DOMAIN-SUFFIX, koowo.com
-DOMAIN-SUFFIX, kuwo.cn
-
-DOMAIN-SUFFIX, ximalaya.com
-DOMAIN-SUFFIX, xmcdn.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, adbehavior.ximalaya.com
-DOMAIN-SUFFIX, adse.wsa.ximalaya.com
-DOMAIN-SUFFIX, adse.ximalaya.com
-
-
-DOMAIN-SUFFIX, qqmusic.com
-DOMAIN-SUFFIX, tencentmusic.com
-
-DOMAIN-SUFFIX, kg.qq.com
-DOMAIN-SUFFIX, music.qq.com
-DOMAIN-SUFFIX, y.qq.com
-
-# 懒人听书
-DOMAIN-SUFFIX, lrts.me
-DOMAIN-SUFFIX, mting.info
-DOMAIN-SUFFIX, wting.info
-
-# 爱听卓乐
-DOMAIN-SUFFIX, 97ting.com
-DOMAIN-SUFFIX, tingmall.com
-DOMAIN-SUFFIX, ultimatemusic.cn
-
-# Ads/tracking
-DOMAIN-SUFFIX, ad.tencentmusic.com
-DOMAIN-SUFFIX, adstats.tencentmusic.com
-DOMAIN-SUFFIX, monitor.music.qq.com
-DOMAIN-SUFFIX, report.tencentmusic.com
-DOMAIN-SUFFIX, stat.y.qq.com
-DOMAIN-SUFFIX, tmead.y.qq.com
-DOMAIN-SUFFIX, tmeadcomm.y.qq.com
-
-DOMAIN-SUFFIX, cnzz.com
-DOMAIN-SUFFIX, mobmore.com
-DOMAIN-SUFFIX, puata.info
-DOMAIN-SUFFIX, shujupie.com
-DOMAIN-SUFFIX, umeng.com
-DOMAIN-SUFFIX, umengcloud.com
-DOMAIN-SUFFIX, umsns.com
-DOMAIN-SUFFIX, umtrack.com
-DOMAIN-SUFFIX, uyunad.com
-DOMAIN-SUFFIX, whalecloud.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, aaid.umeng.com
-DOMAIN-SUFFIX, alog.umeng.com
-DOMAIN-SUFFIX, alog.umengcloud.com
-DOMAIN-SUFFIX, alogs.umeng.com
-DOMAIN-SUFFIX, alogus.umeng.com
-DOMAIN-SUFFIX, ar.umeng.com
-DOMAIN-SUFFIX, aspect-upush.umeng.com
-DOMAIN-SUFFIX, audid.umeng.com
-DOMAIN-SUFFIX, ccs.umeng.com
-DOMAIN-SUFFIX, cnlogs.umeng.com
-DOMAIN-SUFFIX, cnlogs.umengcloud.com
-DOMAIN-SUFFIX, log.umtrack.com
-DOMAIN-SUFFIX, new-aaid.umeng.com
-DOMAIN-SUFFIX, new-aaid.umeng.com.gds.alibabadns.com
-DOMAIN-SUFFIX, oc.umeng.com
-DOMAIN-SUFFIX, plbslog.umeng.com
-DOMAIN-SUFFIX, resolve.umeng.com
-DOMAIN-SUFFIX, ulogs.umeng.com
-DOMAIN-SUFFIX, ulogs.umengcloud.com
-DOMAIN-SUFFIX, utoken.umeng.com
-DOMAIN-SUFFIX, w.cnzz.com
-DOMAIN-SUFFIX, z.gds.cnzz.com
-
-# https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/185
-# errlog.umeng.com
-# errnewlog.umeng.com
-
 DOMAIN-SUFFIX, unity.com
 DOMAIN-SUFFIX, unity3d.com
 DOMAIN-SUFFIX, vivox.com
@@ -18360,348 +17652,6 @@ DOMAIN-SUFFIX, iads.unity3d.com
 DOMAIN-SUFFIX, perf.cloud.unity3d.com
 DOMAIN-SUFFIX, perf-events.cloud.unity3d.com
 DOMAIN-SUFFIX, unityads.unity3d.com
-
-# Use `geosite:mailru-group` if you want to match the entire VK Group
-DOMAIN-SUFFIX, mvk.com
-DOMAIN-SUFFIX, vk.cc
-DOMAIN-SUFFIX, vk.com
-DOMAIN-SUFFIX, vk.design
-DOMAIN-SUFFIX, vk.link
-DOMAIN-SUFFIX, vk.ru
-DOMAIN-SUFFIX, vkontakte.com
-DOMAIN-SUFFIX, vkontakte.ru
-
-# Ads and tracking
-DOMAIN-SUFFIX, adv.vk.com
-DOMAIN-SUFFIX, analytics.vk.com
-DOMAIN-SUFFIX, ms.vk.com
-DOMAIN-SUFFIX, ms.vk.ru
-DOMAIN-SUFFIX, target.vk.ru
-DOMAIN-SUFFIX, vk-analytics.ru
-DOMAIN, adblogger.vk.com
-DOMAIN, adblogger.vk.ru
-DOMAIN, ads.vk.com
-DOMAIN, ads.vk.ru
-DOMAIN, adv.vk.ru
-DOMAIN, advk.vk.ru
-DOMAIN, analytics.vk.ru
-DOMAIN, stats.vk-portal.net
-DOMAIN, target.vk.com
-
-# CDNs
-DOMAIN-SUFFIX, cdn-vk.net
-DOMAIN-SUFFIX, cdn-vk.ru
-DOMAIN-SUFFIX, userapi.com
-DOMAIN-SUFFIX, userapi.ru
-DOMAIN-SUFFIX, vk-cdn.me
-DOMAIN-SUFFIX, vk-cdn.net
-DOMAIN-SUFFIX, vk-portal.net
-DOMAIN-SUFFIX, vkcache.com
-DOMAIN-SUFFIX, vkcdnservice.com
-DOMAIN-SUFFIX, vkcloud-static.ru
-DOMAIN-SUFFIX, vktech-static.ru
-DOMAIN-SUFFIX, vkuser.net
-DOMAIN-SUFFIX, vkusercdn.ru
-DOMAIN-SUFFIX, vkuserphoto.ru
-DOMAIN-SUFFIX, vkuseraudio.com
-DOMAIN-SUFFIX, vkuseraudio.net
-DOMAIN-SUFFIX, vkuseraudio.ru
-DOMAIN-SUFFIX, vkuserlive.com
-DOMAIN-SUFFIX, vkuserlive.net
-DOMAIN-SUFFIX, vkuservideo.com
-DOMAIN-SUFFIX, vkuservideo.net
-DOMAIN-SUFFIX, vkuservideo.ru
-
-# VK Messenger
-DOMAIN-SUFFIX, vk.me
-DOMAIN-SUFFIX, vkmessenger.app
-DOMAIN-SUFFIX, vkmessenger.com
-
-# VK Pay
-DOMAIN-SUFFIX, vkpay.app
-DOMAIN-SUFFIX, vkpay.com
-DOMAIN-SUFFIX, vkpay.io
-DOMAIN-SUFFIX, vkpay.ru
-
-DOMAIN-SUFFIX, ai-guardrail.com
-DOMAIN-SUFFIX, ai-guardrail.com.cn
-DOMAIN-SUFFIX, ai-kaleidoscope.com
-DOMAIN-SUFFIX, aigc-cloud.com
-DOMAIN-SUFFIX, aka815.net
-DOMAIN-SUFFIX, ark-doc-resources.cn
-DOMAIN-SUFFIX, auto-validation.com
-DOMAIN-SUFFIX, bdcglb.com
-DOMAIN-SUFFIX, bdcgslb.com
-DOMAIN-SUFFIX, bdcgtm.com
-DOMAIN-SUFFIX, bdeglb.com
-DOMAIN-SUFFIX, bdegnine.com
-DOMAIN-SUFFIX, bdegslb.com
-DOMAIN-SUFFIX, bdegtm.com
-DOMAIN-SUFFIX, bhgslb.com
-DOMAIN-SUFFIX, bhgtm.com
-DOMAIN-SUFFIX, bpgslbcn.com
-DOMAIN-SUFFIX, bpigagtm.com
-DOMAIN-SUFFIX, bpigagtm.net
-DOMAIN-SUFFIX, bplslb.com
-DOMAIN-SUFFIX, bpltm.com
-DOMAIN-SUFFIX, bvfcdn2.com
-DOMAIN-SUFFIX, bvfcdn3.com
-DOMAIN-SUFFIX, bvglb.com
-DOMAIN-SUFFIX, bvgslb.com
-DOMAIN-SUFFIX, bvgtm.com
-DOMAIN-SUFFIX, byte-dns.com
-DOMAIN-SUFFIX, byte-dns.net
-DOMAIN-SUFFIX, bytefcdnrd-tob.com
-DOMAIN-SUFFIX, bytehiservice.com
-DOMAIN-SUFFIX, bytehouse.cn
-DOMAIN-SUFFIX, byteinspire.cn
-DOMAIN-SUFFIX, byteinspire.com
-DOMAIN-SUFFIX, byteplus-api-test.com
-DOMAIN-SUFFIX, byteplus-api-test.com.cn
-DOMAIN-SUFFIX, byteplus-api.com.cn
-DOMAIN-SUFFIX, byteplusapi-test.com
-DOMAIN-SUFFIX, byteplusapi-test.com.cn
-DOMAIN-SUFFIX, byteplusapi.com.cn
-DOMAIN-SUFFIX, bytepluses-test.com
-DOMAIN-SUFFIX, bytepluses.com.cn
-DOMAIN-SUFFIX, bytepluspcs-test.com
-DOMAIN-SUFFIX, bytertcmedia.com
-DOMAIN-SUFFIX, bytevdn-boe.com
-DOMAIN-SUFFIX, bytevdn.com
-DOMAIN-SUFFIX, cache4ever.com
-DOMAIN-SUFFIX, cache666.com
-DOMAIN-SUFFIX, celersyn.com
-DOMAIN-SUFFIX, clawhub-mirror.com
-DOMAIN-SUFFIX, clawhubmirror.com
-DOMAIN-SUFFIX, clawsentry.cn
-DOMAIN-SUFFIX, cloudendpoint.cn
-DOMAIN-SUFFIX, commonpcs-test.com
-DOMAIN-SUFFIX, commonpcs.com
-DOMAIN-SUFFIX, datawindexmarket.com
-DOMAIN-SUFFIX, douyincloud.net
-DOMAIN-SUFFIX, douyincloud.run
-DOMAIN-SUFFIX, dycloud.run
-DOMAIN-SUFFIX, dycloudbk.com
-DOMAIN-SUFFIX, edgeceler.com
-DOMAIN-SUFFIX, emr-volces.com
-DOMAIN-SUFFIX, feilian.cn
-DOMAIN-SUFFIX, findskill.com
-DOMAIN-SUFFIX, flgff.cn
-DOMAIN-SUFFIX, hsz71.cn
-DOMAIN-SUFFIX, huoshanfake.com
-DOMAIN-SUFFIX, ibytepluses-test.com
-DOMAIN-SUFFIX, ibytepluses.com.cn
-DOMAIN-SUFFIX, iccvlog.com
-DOMAIN-SUFFIX, ifeilian.cn
-DOMAIN-SUFFIX, ifeilian.com
-DOMAIN-SUFFIX, iga-pages.com
-DOMAIN-SUFFIX, inspirecloud.cn
-DOMAIN-SUFFIX, inspirecloud.com
-DOMAIN-SUFFIX, isealsuite.com
-DOMAIN-SUFFIX, ivolces-test.com
-DOMAIN-SUFFIX, ivolces.cn
-DOMAIN-SUFFIX, ivolces.com
-DOMAIN-SUFFIX, juneyaotravelvolc.com
-DOMAIN-SUFFIX, kfcbest.com
-DOMAIN-SUFFIX, kych5.com
-DOMAIN-SUFFIX, livesaascdn.com
-DOMAIN-SUFFIX, livesaasvolccdn.com
-DOMAIN-SUFFIX, mediaainet.com
-DOMAIN-SUFFIX, multilingual-volc.com
-DOMAIN-SUFFIX, omini-shield.com
-DOMAIN-SUFFIX, openviking.net
-DOMAIN-SUFFIX, qingfuwu.cn
-DOMAIN-SUFFIX, qingfuwu.com
-DOMAIN-SUFFIX, qingfuwuapi.cn
-DOMAIN-SUFFIX, qingfuwucdn.com
-DOMAIN-SUFFIX, sealsuite.com
-DOMAIN-SUFFIX, sealsuite.net
-DOMAIN-SUFFIX, slbauto.com
-DOMAIN-SUFFIX, sms18.com
-DOMAIN-SUFFIX, speedifyvolcai.com
-DOMAIN-SUFFIX, speedifyvolcaiv2.com
-DOMAIN-SUFFIX, szacq.cn
-DOMAIN-SUFFIX, toutiaopan.com
-DOMAIN-SUFFIX, toutiaopanapi.com
-DOMAIN-SUFFIX, ttgslb.com
-DOMAIN-SUFFIX, ttgtm.com
-DOMAIN-SUFFIX, v2ig.cn
-DOMAIN-SUFFIX, v2mg.cn
-DOMAIN-SUFFIX, v2xg.cn
-DOMAIN-SUFFIX, ve-imcloud.com
-DOMAIN-SUFFIX, ve-omnishield.com.cn
-DOMAIN-SUFFIX, ve-trafficroute.com
-DOMAIN-SUFFIX, ve-trafficroute.net
-DOMAIN-SUFFIX, vecdnlb.com
-DOMAIN-SUFFIX, vecloudgame.com
-DOMAIN-SUFFIX, vedcdnlb.com
-DOMAIN-SUFFIX, vedsalb.com
-DOMAIN-SUFFIX, veefdev.com
-DOMAIN-SUFFIX, veew-alb-cn1.com
-DOMAIN-SUFFIX, veew-alb-cn2.com
-DOMAIN-SUFFIX, veew-alb-ts.com
-DOMAIN-SUFFIX, vegalb.com
-DOMAIN-SUFFIX, vegslb.com
-DOMAIN-SUFFIX, vegtm.net
-DOMAIN-SUFFIX, veicplive.com
-DOMAIN-SUFFIX, veigagslb.com
-DOMAIN-SUFFIX, veigagslb.net
-DOMAIN-SUFFIX, vemarsdev.com
-DOMAIN-SUFFIX, vemarsstatic.com
-DOMAIN-SUFFIX, vemarsweb.com
-DOMAIN-SUFFIX, vertciot.com
-DOMAIN-SUFFIX, vestack.cloud
-DOMAIN-SUFFIX, vol1.cn
-DOMAIN-SUFFIX, vol6.cn
-DOMAIN-SUFFIX, volc-dns.com
-DOMAIN-SUFFIX, volc-dns.net
-DOMAIN-SUFFIX, volc-dns.pub
-DOMAIN-SUFFIX, volc-embed.com
-DOMAIN-SUFFIX, volcadocean.com
-DOMAIN-SUFFIX, volcadvc.com
-DOMAIN-SUFFIX, volcalb.com
-DOMAIN-SUFFIX, volcanoaisearchshare.com
-DOMAIN-SUFFIX, volcanoarkshare.com
-DOMAIN-SUFFIX, volcapig.com
-DOMAIN-SUFFIX, volcapp.com
-DOMAIN-SUFFIX, volcappbuilder.com
-DOMAIN-SUFFIX, volcautovod.com
-DOMAIN-SUFFIX, volcbiz.com
-DOMAIN-SUFFIX, volcca.cn
-DOMAIN-SUFFIX, volcca.com
-DOMAIN-SUFFIX, volcca.net
-DOMAIN-SUFFIX, volccdn.cn
-DOMAIN-SUFFIX, volccdn.com
-DOMAIN-SUFFIX, volccdn1.com
-DOMAIN-SUFFIX, volccdn2.com
-DOMAIN-SUFFIX, volccloudidentity.com
-DOMAIN-SUFFIX, volcdcdnlb.net
-DOMAIN-SUFFIX, volcddos.com
-DOMAIN-SUFFIX, volcddos001.com
-DOMAIN-SUFFIX, volcdem.com
-DOMAIN-SUFFIX, volcdlspace.cn
-DOMAIN-SUFFIX, volcdn.com
-DOMAIN-SUFFIX, volcdns.com
-DOMAIN-SUFFIX, volcdns.pub
-DOMAIN-SUFFIX, volcdsagslb.net
-DOMAIN-SUFFIX, volcdsalb.net
-DOMAIN-SUFFIX, volceapi.com
-DOMAIN-SUFFIX, volceapplog.com
-DOMAIN-SUFFIX, volcecr.com
-DOMAIN-SUFFIX, volcecw.com
-DOMAIN-SUFFIX, volcenginapi.com
-DOMAIN-SUFFIX, volcengine-api-test.com
-DOMAIN-SUFFIX, volcengine-api.cn
-DOMAIN-SUFFIX, volcengine-api.com
-DOMAIN-SUFFIX, volcengine-dns.com
-DOMAIN-SUFFIX, volcengine-dns.net
-DOMAIN-SUFFIX, volcengine.cn
-DOMAIN-SUFFIX, volcengine.com
-DOMAIN-SUFFIX, volcengine.net
-DOMAIN-SUFFIX, volcenginealb.com
-DOMAIN-SUFFIX, volcengineapi-test.com
-DOMAIN-SUFFIX, volcengineapi.cn
-DOMAIN-SUFFIX, volcengineapi.com
-DOMAIN-SUFFIX, volcenginedns.com
-DOMAIN-SUFFIX, volcenginedns.net
-DOMAIN-SUFFIX, volcenginepaas.com
-DOMAIN-SUFFIX, volces-test.com
-DOMAIN-SUFFIX, volces.cn
-DOMAIN-SUFFIX, volces.com
-DOMAIN-SUFFIX, volcfake.com
-DOMAIN-SUFFIX, volcfcdn.com
-DOMAIN-SUFFIX, volcfcdnbyte.com
-DOMAIN-SUFFIX, volcfcdndvs.com
-DOMAIN-SUFFIX, volcfcdndvs1.com
-DOMAIN-SUFFIX, volcfcdndvs2.com
-DOMAIN-SUFFIX, volcfcdndvs3.com
-DOMAIN-SUFFIX, volcfcdnplus.com
-DOMAIN-SUFFIX, volcfcdnrd.com
-DOMAIN-SUFFIX, volcfcdnsc.com
-DOMAIN-SUFFIX, volcfxgjrtm.com
-DOMAIN-SUFFIX, volcgalb.net
-DOMAIN-SUFFIX, volcgroup.com
-DOMAIN-SUFFIX, volcgslb-b.com
-DOMAIN-SUFFIX, volcgslb-mlt.com
-DOMAIN-SUFFIX, volcgslb-mltb.com
-DOMAIN-SUFFIX, volcgslb.com
-DOMAIN-SUFFIX, volcgtm-b.com
-DOMAIN-SUFFIX, volcgtm.com
-DOMAIN-SUFFIX, volciad.com
-DOMAIN-SUFFIX, volcimagex.cn
-DOMAIN-SUFFIX, volcimagex.com
-DOMAIN-SUFFIX, volcimagex.net
-DOMAIN-SUFFIX, volcimagextest.com
-DOMAIN-SUFFIX, volcisms.com
-DOMAIN-SUFFIX, volclivebyte.com
-DOMAIN-SUFFIX, volclivedemo.com
-DOMAIN-SUFFIX, volclivedvs.com
-DOMAIN-SUFFIX, volcliveplus.com
-DOMAIN-SUFFIX, volclivesaas01.com
-DOMAIN-SUFFIX, volclivesaas02.com
-DOMAIN-SUFFIX, volclivesaas03.com
-DOMAIN-SUFFIX, volclivesaas04.com
-DOMAIN-SUFFIX, volclivesaas05.com
-DOMAIN-SUFFIX, volclivesaasbp.com
-DOMAIN-SUFFIX, volclivesaascdn.com
-DOMAIN-SUFFIX, volcmagicpage.com
-DOMAIN-SUFFIX, volcmcdn1.com
-DOMAIN-SUFFIX, volcmcdn2.com
-DOMAIN-SUFFIX, volcmcdn3.com
-DOMAIN-SUFFIX, volcmcdn4.com
-DOMAIN-SUFFIX, volcmcdnalias.com
-DOMAIN-SUFFIX, volcmcdnalias1.com
-DOMAIN-SUFFIX, volcmcdnalias2.com
-DOMAIN-SUFFIX, volcmcdnsched1.com
-DOMAIN-SUFFIX, volcmcdnsched2.com
-DOMAIN-SUFFIX, volcmcp.com
-DOMAIN-SUFFIX, volcmedialive.com
-DOMAIN-SUFFIX, volcmedialivecn.com
-DOMAIN-SUFFIX, volcmedialivecnn.com
-DOMAIN-SUFFIX, volcmgs.com
-DOMAIN-SUFFIX, volcmlt-b.com
-DOMAIN-SUFFIX, volcmlt.com
-DOMAIN-SUFFIX, volcmusecdn.com
-DOMAIN-SUFFIX, volcocic.com
-DOMAIN-SUFFIX, volcopjrtm.com
-DOMAIN-SUFFIX, volcpartner.com
-DOMAIN-SUFFIX, volcpartner.net
-DOMAIN-SUFFIX, volcpcs-test.com
-DOMAIN-SUFFIX, volcpcs.com
-DOMAIN-SUFFIX, volcproxy-boe.net
-DOMAIN-SUFFIX, volcproxy-test.net
-DOMAIN-SUFFIX, volcproxy.net
-DOMAIN-SUFFIX, volcsdns-test.com
-DOMAIN-SUFFIX, volcsdns.cn
-DOMAIN-SUFFIX, volcsdns.com
-DOMAIN-SUFFIX, volcsdns.net
-DOMAIN-SUFFIX, volcsirius.com
-DOMAIN-SUFFIX, volcsiriusbd.com
-DOMAIN-SUFFIX, volcspaceeduc.com
-DOMAIN-SUFFIX, volcstack.com
-DOMAIN-SUFFIX, volctracer.com
-DOMAIN-SUFFIX, volctrack.com
-DOMAIN-SUFFIX, volctraffic.com
-DOMAIN-SUFFIX, volctranscdn.com
-DOMAIN-SUFFIX, volcvehicle.com
-DOMAIN-SUFFIX, volcvideo.com
-DOMAIN-SUFFIX, volcvms.com
-DOMAIN-SUFFIX, volcvod.com
-DOMAIN-SUFFIX, volcwaf.com
-DOMAIN-SUFFIX, volcwaf001.com
-DOMAIN-SUFFIX, volx.cn
-DOMAIN-SUFFIX, writingo-editor.com
-DOMAIN-SUFFIX, writingo.net
-DOMAIN-SUFFIX, xck31.cn
-DOMAIN-SUFFIX, xflowedge.com
-DOMAIN-SUFFIX, xyf61.cn
-DOMAIN-SUFFIX, ytxptd.cn
-DOMAIN-SUFFIX, ytxptz.cn
-DOMAIN-SUFFIX, zebracdn.com
-DOMAIN-SUFFIX, zjytxd.cn
-DOMAIN-SUFFIX, zjytxp.cn
-DOMAIN-SUFFIX, zml81.cn
-DOMAIN-SUFFIX, zvip.cn
 
 DOMAIN-SUFFIX, digital-wb.ru
 DOMAIN-SUFFIX, digitalwb.ru
@@ -18823,6 +17773,20 @@ DOMAIN, marketing-info.wildberries.ru
 DOMAIN, marketplace-sentry.wb.ru
 DOMAIN, sentry.wb.ru
 DOMAIN, web-analytics.wildberries.ru
+
+DOMAIN-SUFFIX, videopress.com
+DOMAIN-SUFFIX, w.org
+DOMAIN-SUFFIX, wordcamp.org
+DOMAIN-SUFFIX, wordpress.com
+DOMAIN-SUFFIX, wordpress.net
+DOMAIN-SUFFIX, wordpress.org
+DOMAIN-SUFFIX, wordpress.tv
+DOMAIN-SUFFIX, wp-themes.com
+DOMAIN-SUFFIX, wp.com
+DOMAIN-SUFFIX, wpvip.com
+
+DOMAIN, stats.wordpress.com
+DOMAIN, stats.wp.com
 
 DOMAIN-SUFFIX, 5ka.ru
 DOMAIN-SUFFIX, 5post.market
@@ -19152,42 +18116,6 @@ DOMAIN, mc.yango.com
 DOMAIN, pixel.yandex.com
 DOMAIN, report.ap.yandex-net.ru
 
-# youku uses some alicdn services, so this must use with domain list "alibaba"
-DOMAIN-SUFFIX, 9xsecndns.cn
-DOMAIN-SUFFIX, kumiao.com
-DOMAIN-SUFFIX, soku.com
-DOMAIN-SUFFIX, tudou.com
-DOMAIN-SUFFIX, ykimg.com
-DOMAIN-SUFFIX, youku.com
-DOMAIN-SUFFIX, youku.tv
-DOMAIN-SUFFIX, youkuhonor.com
-DOMAIN-SUFFIX, youkuplay.com
-
-DOMAIN, ykimg.alicdn.com
-
-# Ads/tracking
-DOMAIN-SUFFIX, ad.api.3g.youku.com
-DOMAIN-SUFFIX, ad.api.mobile.youku.com
-DOMAIN-SUFFIX, ad.mobile.youku.com
-DOMAIN-SUFFIX, adashx.ut.youku.com
-DOMAIN-SUFFIX, atm.youku.com
-DOMAIN-SUFFIX, e.stat.ykimg.com
-DOMAIN-SUFFIX, ems.youku.com
-DOMAIN-SUFFIX, guanggaoad.youku.com
-DOMAIN-SUFFIX, h-adashx.ut.youku.com
-DOMAIN-SUFFIX, lstat.youku.com
-DOMAIN-SUFFIX, mobilemsg.youku.com
-DOMAIN-SUFFIX, msg.youku.com
-DOMAIN-SUFFIX, p-log.ykimg.com
-DOMAIN-SUFFIX, passport-log.youku.com
-DOMAIN-SUFFIX, pl.youku.com
-DOMAIN-SUFFIX, s-adashx.ut.youku.com
-DOMAIN-SUFFIX, stat.youku.com
-DOMAIN-SUFFIX, statis.api.3g.youku.com
-DOMAIN-SUFFIX, v6-adashx.ut.youku.com
-DOMAIN-SUFFIX, yk-ssp.ad.youku.com
-DOMAIN-SUFFIX, ykad-data.youku.com
-
 DOMAIN-SUFFIX, zhihu.com
 DOMAIN-SUFFIX, zhimg.com
 
@@ -19199,7 +18127,4 @@ DOMAIN-SUFFIX, vzuu.com
 DOMAIN-SUFFIX, crash2.zhihu.com
 DOMAIN-SUFFIX, zhihu-web-analytics.zhihu.com
 
-
-DOMAIN-SUFFIX, 51.la
-DOMAIN-SUFFIX, flurry.com
 

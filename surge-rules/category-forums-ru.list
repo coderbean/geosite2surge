@@ -1,3 +1,9 @@
+## Multi domains
+# LiveInternet
+DOMAIN-SUFFIX, liveinternet.ru
+DOMAIN-SUFFIX, li.ru
+
+## Single domains
 DOMAIN-SUFFIX, dtf.ru           # Platform for discussing games, movies, development, technology and everything else in the world
 DOMAIN-SUFFIX, joyreactor.cc    # All-purpose RU forum
 DOMAIN-SUFFIX, opennet.dev      # Website about open source, linux, BSD and unix systems

@@ -8,3 +8,6 @@ DOMAIN-SUFFIX, wordpress.tv
 DOMAIN-SUFFIX, wp-themes.com
 DOMAIN-SUFFIX, wp.com
 DOMAIN-SUFFIX, wpvip.com
+
+DOMAIN, stats.wordpress.com
+DOMAIN, stats.wp.com

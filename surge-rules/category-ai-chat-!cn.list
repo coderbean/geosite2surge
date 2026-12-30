@@ -124,6 +124,7 @@ DOMAIN, appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX, g.ai
+DOMAIN-SUFFIX, google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -247,6 +248,9 @@ DOMAIN, pplx-res.cloudinary.com
 DOMAIN-SUFFIX, poe.com
 DOMAIN-SUFFIX, poecdn.net
 
+DOMAIN-SUFFIX, suno.ai
+DOMAIN-SUFFIX, suno.com
+
 DOMAIN-SUFFIX, codeium.com
 DOMAIN-SUFFIX, codeiumdata.com
 DOMAIN-SUFFIX, windsurf.build
@@ -308,10 +312,6 @@ DOMAIN-SUFFIX, kling.ai
 DOMAIN-SUFFIX, lovable.app
 DOMAIN-SUFFIX, lovable.dev
 DOMAIN-SUFFIX, lovableproject.com
-
-# Suno
-DOMAIN-SUFFIX, suno.ai
-DOMAIN-SUFFIX, suno.com
 
 # v0 (Vercel)
 DOMAIN-SUFFIX, v0.app

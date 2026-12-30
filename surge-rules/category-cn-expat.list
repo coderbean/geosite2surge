@@ -164,6 +164,10 @@ DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
 DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
 DOMAIN-SUFFIX, registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+DOMAIN-SUFFIX, cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX, dashscope.aliyuncs.com
+
 # Ads/tracking
 DOMAIN-SUFFIX, acjs.aliyun.com
 DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com
@@ -782,6 +786,7 @@ DOMAIN-SUFFIX, building.fun
 DOMAIN-SUFFIX, instreet.com
 DOMAIN-SUFFIX, doubao-dev.com
 DOMAIN-SUFFIX, doubao.com
+DOMAIN-SUFFIX, doubao.link
 DOMAIN-SUFFIX, doubaoapps.com
 DOMAIN-SUFFIX, doubaocdn.com
 DOMAIN-SUFFIX, hi-butterfly.cn
@@ -1077,6 +1082,10 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com
 
 # 北京引力弹弓科技有限公司 京ICP备2024062284号
@@ -1654,7 +1663,9 @@ DOMAIN-SUFFIX, vlabvod.com
 # CapCut
 DOMAIN-SUFFIX, capcut.cn
 DOMAIN-SUFFIX, capcut.com
+DOMAIN-SUFFIX, capcutapi.com
 DOMAIN-SUFFIX, capcutcdn-us.com
+DOMAIN-SUFFIX, capcutstatic.com
 
 # 今日头条
 DOMAIN-SUFFIX, toutiao.com
@@ -3265,6 +3276,7 @@ DOMAIN-SUFFIX, tencentcloud-aiot.com
 DOMAIN-SUFFIX, tencentcloudapi.com
 DOMAIN-SUFFIX, tencentcloudclub.com
 DOMAIN-SUFFIX, tencentcloudcr.com
+DOMAIN-SUFFIX, tencentcloudmaas.com
 DOMAIN-SUFFIX, tencentcloudmarket.com
 DOMAIN-SUFFIX, tencentcloudns.com
 DOMAIN-SUFFIX, tencentcloudsec.com
@@ -3283,6 +3295,7 @@ DOMAIN-SUFFIX, tencenteiam.com
 DOMAIN-SUFFIX, tencentelasticsearch.com
 DOMAIN-SUFFIX, tencentid.com
 DOMAIN-SUFFIX, tencentidentity.com
+DOMAIN-SUFFIX, tencentmaas.com
 DOMAIN-SUFFIX, tencentproxy.com
 DOMAIN-SUFFIX, tencentrio.com
 DOMAIN-SUFFIX, tencenttid.com

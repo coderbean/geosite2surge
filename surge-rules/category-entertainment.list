@@ -509,6 +509,7 @@ DOMAIN-SUFFIX, honkaiimpact3.com
 
 # 星穹鐵道
 DOMAIN-SUFFIX, honkaistarrail.com
+DOMAIN-SUFFIX, starrails.com
 
 # 短網址
 DOMAIN-SUFFIX, hoyo.link
@@ -2275,6 +2276,9 @@ DOMAIN-SUFFIX, subscene.com
 # Subscene image hosting site
 DOMAIN, i.jeded.com
 
+DOMAIN-SUFFIX, suno.ai
+DOMAIN-SUFFIX, suno.com
+
 DOMAIN-SUFFIX, tidal.com
 DOMAIN-SUFFIX, tidalhifi.com
 DOMAIN-SUFFIX, wimpmusic.com
@@ -2321,6 +2325,10 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com
 
 DOMAIN-SUFFIX, themoviedb.org

@@ -40,4 +40,8 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com

@@ -82,6 +82,10 @@ DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
 DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
 DOMAIN-SUFFIX, registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+DOMAIN-SUFFIX, cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX, dashscope.aliyuncs.com
+
 # Ads/tracking
 DOMAIN-SUFFIX, acjs.aliyun.com
 DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com

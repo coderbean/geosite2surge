@@ -433,6 +433,10 @@ DOMAIN-SUFFIX, oss-us-east-1.aliyuncs.com
 DOMAIN-SUFFIX, oss-us-west-1.aliyuncs.com
 DOMAIN-SUFFIX, registry.aliyuncs.com
 
+## DashScope / Alibaba Cloud Model Studio (Bailian) API
+DOMAIN-SUFFIX, cn-beijing.maas.aliyuncs.com
+DOMAIN-SUFFIX, dashscope.aliyuncs.com
+
 # Ads/tracking
 DOMAIN-SUFFIX, acjs.aliyun.com
 DOMAIN-SUFFIX, adash-emas.cn-hangzhou.aliyuncs.com
@@ -2857,6 +2861,7 @@ DOMAIN, amp-api.apps.apple.com
 DOMAIN, api-edge.apps.apple.com
 DOMAIN, communities.apple.com
 DOMAIN, configuration.ls.apple.com
+DOMAIN, device-config.pcms.apple.com
 DOMAIN, discussionschinese.apple.com
 DOMAIN, fides-pol.apple.com
 DOMAIN, gspe12-cn-ssl.ls.apple.com
@@ -3051,6 +3056,7 @@ DOMAIN, stats.avito.ru
 DOMAIN-SUFFIX, baidu
 
 DOMAIN-SUFFIX, 91.com
+DOMAIN-SUFFIX, aipage.cn
 DOMAIN-SUFFIX, aipage.com
 DOMAIN-SUFFIX, antpcdn.com
 DOMAIN-SUFFIX, apollo.auto
@@ -3066,6 +3072,7 @@ DOMAIN-SUFFIX, baidubcr.com
 DOMAIN-SUFFIX, baiducontent.com
 DOMAIN-SUFFIX, baidupcs.com
 DOMAIN-SUFFIX, baidustatic.com
+DOMAIN-SUFFIX, baiduyijian.com
 DOMAIN-SUFFIX, baiduyuncdn.cn
 DOMAIN-SUFFIX, baiduyuncdn.com
 DOMAIN-SUFFIX, baiduyuncdn.net
@@ -3075,6 +3082,7 @@ DOMAIN-SUFFIX, bce-cdn.cn
 DOMAIN-SUFFIX, bce-cdn.com
 DOMAIN-SUFFIX, bce-cdn.net
 DOMAIN-SUFFIX, bcebos.com
+DOMAIN-SUFFIX, bcehost.com
 DOMAIN-SUFFIX, bcelive.com
 DOMAIN-SUFFIX, bdcloudapi.com
 DOMAIN-SUFFIX, bdimg.com
@@ -3087,6 +3095,7 @@ DOMAIN-SUFFIX, bdydns.cn
 DOMAIN-SUFFIX, bdydns.com
 DOMAIN-SUFFIX, bdydns.net
 DOMAIN-SUFFIX, chuanke.com
+DOMAIN-SUFFIX, cysuo.com
 DOMAIN-SUFFIX, dlnel.com
 DOMAIN-SUFFIX, dlnel.org
 DOMAIN-SUFFIX, duapp.com
@@ -3224,6 +3233,7 @@ DOMAIN-SUFFIX, building.fun
 DOMAIN-SUFFIX, instreet.com
 DOMAIN-SUFFIX, doubao-dev.com
 DOMAIN-SUFFIX, doubao.com
+DOMAIN-SUFFIX, doubao.link
 DOMAIN-SUFFIX, doubaoapps.com
 DOMAIN-SUFFIX, doubaocdn.com
 DOMAIN-SUFFIX, hi-butterfly.cn
@@ -3519,6 +3529,10 @@ DOMAIN, roovza.launches.appsflyersdk.com
 DOMAIN, roovza.skadsdk.appsflyersdk.com
 
 # Ads/tracking
+DOMAIN-SUFFIX, ads-api.tiktok.com
+DOMAIN-SUFFIX, ads-sg.tiktok.com
+DOMAIN-SUFFIX, ads.tiktok.com
+DOMAIN-SUFFIX, analytics-sg.tiktok.com
 DOMAIN-SUFFIX, analytics.tiktok.com
 
 # 北京引力弹弓科技有限公司 京ICP备2024062284号
@@ -4096,7 +4110,9 @@ DOMAIN-SUFFIX, vlabvod.com
 # CapCut
 DOMAIN-SUFFIX, capcut.cn
 DOMAIN-SUFFIX, capcut.com
+DOMAIN-SUFFIX, capcutapi.com
 DOMAIN-SUFFIX, capcutcdn-us.com
+DOMAIN-SUFFIX, capcutstatic.com
 
 # 今日头条
 DOMAIN-SUFFIX, toutiao.com
@@ -5059,6 +5075,7 @@ DOMAIN, appsgenaiserver-pa.googleapis.com
 
 # Google Search AI Mode
 DOMAIN-SUFFIX, g.ai
+DOMAIN-SUFFIX, google.ai
 
 # Gemini Code Assist
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
@@ -7921,6 +7938,7 @@ DOMAIN-SUFFIX, azurecosmosdb.info
 DOMAIN-SUFFIX, azurecosmosdb.net
 DOMAIN-SUFFIX, azurecr-test.cn
 DOMAIN-SUFFIX, azurecr.cn
+DOMAIN-SUFFIX, azurecr.io
 DOMAIN-SUFFIX, azuredatabricks.net
 DOMAIN-SUFFIX, azuredevopslaunch.com
 DOMAIN-SUFFIX, azuredigitaltwin.com
@@ -7963,7 +7981,7 @@ DOMAIN-SUFFIX, cosmosdb.net
 DOMAIN-SUFFIX, devopsms.com
 DOMAIN-SUFFIX, gotcosmos.com
 DOMAIN-SUFFIX, hdinsightservices.cn
-DOMAIN-SUFFIX, in.applicationinsights.azure.com
+DOMAIN-SUFFIX, int-azure-api.net
 DOMAIN-SUFFIX, management-azure-devices-int.net
 DOMAIN-SUFFIX, management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX, management-azure-devices.cn
@@ -8021,8 +8039,6 @@ DOMAIN-SUFFIX, azchcdns.com
 
 DOMAIN, azure.microsoft.com
 DOMAIN, azuremarketplace.microsoft.com
-DOMAIN, dc.applicationinsights.azure.com
-DOMAIN, live.applicationinsights.azure.com
 
 # Azure DNS
 DOMAIN-SUFFIX, azure-dns.cn
@@ -8042,6 +8058,9 @@ DOMAIN-SUFFIX, azure-dns-7.cn
 DOMAIN-SUFFIX, azure-dns-8.cn
 DOMAIN-SUFFIX, azure-dns-9.cn
 DOMAIN-SUFFIX, azure-dns-10.cn
+
+# Telemetry
+DOMAIN-SUFFIX, applicationinsights.azure.com
 
 # All .bing domains
 DOMAIN-SUFFIX, bing
@@ -8147,26 +8166,7 @@ DOMAIN, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN, github-production-user-asset-6210df.s3.amazonaws.com
 
 # Azure Blob Storage
-DOMAIN, productionresultssa0.blob.core.windows.net
-DOMAIN, productionresultssa1.blob.core.windows.net
-DOMAIN, productionresultssa2.blob.core.windows.net
-DOMAIN, productionresultssa3.blob.core.windows.net
-DOMAIN, productionresultssa4.blob.core.windows.net
-DOMAIN, productionresultssa5.blob.core.windows.net
-DOMAIN, productionresultssa6.blob.core.windows.net
-DOMAIN, productionresultssa7.blob.core.windows.net
-DOMAIN, productionresultssa8.blob.core.windows.net
-DOMAIN, productionresultssa9.blob.core.windows.net
-DOMAIN, productionresultssa10.blob.core.windows.net
-DOMAIN, productionresultssa11.blob.core.windows.net
-DOMAIN, productionresultssa12.blob.core.windows.net
-DOMAIN, productionresultssa13.blob.core.windows.net
-DOMAIN, productionresultssa14.blob.core.windows.net
-DOMAIN, productionresultssa15.blob.core.windows.net
-DOMAIN, productionresultssa16.blob.core.windows.net
-DOMAIN, productionresultssa17.blob.core.windows.net
-DOMAIN, productionresultssa18.blob.core.windows.net
-DOMAIN, productionresultssa19.blob.core.windows.net
+URL-REGEX, ^productionresultssa\d+\.blob\.core\.windows\.net$
 
 # Telemetry
 DOMAIN-SUFFIX, cafe.github.com
@@ -8638,6 +8638,7 @@ DOMAIN-SUFFIX, vsallin.net
 DOMAIN-SUFFIX, wbd.ms
 DOMAIN-SUFFIX, what-fan.net
 DOMAIN-SUFFIX, windows-int.net
+DOMAIN-SUFFIX, windows-ppe.net
 DOMAIN-SUFFIX, windows.com
 DOMAIN-SUFFIX, windows.net
 DOMAIN-SUFFIX, windows.nl
@@ -8734,6 +8735,7 @@ DOMAIN-SUFFIX, honkaiimpact3.com
 
 # 星穹鐵道
 DOMAIN-SUFFIX, honkaistarrail.com
+DOMAIN-SUFFIX, starrails.com
 
 # 短網址
 DOMAIN-SUFFIX, hoyo.link
@@ -9884,6 +9886,7 @@ DOMAIN-SUFFIX, tencentcloud-aiot.com
 DOMAIN-SUFFIX, tencentcloudapi.com
 DOMAIN-SUFFIX, tencentcloudclub.com
 DOMAIN-SUFFIX, tencentcloudcr.com
+DOMAIN-SUFFIX, tencentcloudmaas.com
 DOMAIN-SUFFIX, tencentcloudmarket.com
 DOMAIN-SUFFIX, tencentcloudns.com
 DOMAIN-SUFFIX, tencentcloudsec.com
@@ -9902,6 +9905,7 @@ DOMAIN-SUFFIX, tencenteiam.com
 DOMAIN-SUFFIX, tencentelasticsearch.com
 DOMAIN-SUFFIX, tencentid.com
 DOMAIN-SUFFIX, tencentidentity.com
+DOMAIN-SUFFIX, tencentmaas.com
 DOMAIN-SUFFIX, tencentproxy.com
 DOMAIN-SUFFIX, tencentrio.com
 DOMAIN-SUFFIX, tencenttid.com
@@ -10573,7 +10577,6 @@ DOMAIN-SUFFIX, twitpic.com
 DOMAIN-SUFFIX, twitter.biz
 DOMAIN-SUFFIX, twitter.com
 DOMAIN-SUFFIX, twitter.jp
-DOMAIN-SUFFIX, twitter.map.fastly.net
 DOMAIN-SUFFIX, twittercommunity.com
 DOMAIN-SUFFIX, twitterflightschool.com
 DOMAIN-SUFFIX, twitterinc.com
@@ -10586,6 +10589,9 @@ DOMAIN-SUFFIX, twvid.com
 DOMAIN-SUFFIX, vine.co
 DOMAIN-SUFFIX, x.com
 
+DOMAIN-SUFFIX, twitter.map.fastly.net
+
+DOMAIN, ads-api.twitter.com
 DOMAIN, o30969.ingest.us.sentry.io
 
 DOMAIN-SUFFIX, unity.com
@@ -11329,7 +11335,6 @@ DOMAIN-SUFFIX, realsrv.com
 DOMAIN-SUFFIX, s4yxaqyq95.com
 DOMAIN-SUFFIX, shhs-ydd8x2.yjrmss.cn
 DOMAIN-SUFFIX, ssp.api.tappx.com
-DOMAIN-SUFFIX, static.hotjar.com
 DOMAIN-SUFFIX, static.javhd.com
 DOMAIN-SUFFIX, tm-banners.gamingadult.com
 DOMAIN-SUFFIX, trafficfactory.biz
@@ -11353,9 +11358,6 @@ DOMAIN-SUFFIX, pbmp.ali213.net
 # AppLovin
 DOMAIN-SUFFIX, applovin.com
 DOMAIN-SUFFIX, applvn.com
-
-# AppsFlyer
-DOMAIN-SUFFIX, appsflyersdk.com
 
 # hiido
 DOMAIN-SUFFIX, mlog.hiido.com
@@ -11455,14 +11457,6 @@ DOMAIN-SUFFIX, clearbit.com
 DOMAIN-SUFFIX, clearbitjs.com
 DOMAIN-SUFFIX, clearbitscripts.com
 
-# 北京易数科技
-DOMAIN-SUFFIX, datayi.cn
-DOMAIN-SUFFIX, gio.ren
-DOMAIN-SUFFIX, giocdn.com
-DOMAIN-SUFFIX, growin.cn
-DOMAIN-SUFFIX, growingio.cn
-DOMAIN-SUFFIX, growingio.com
-
 DOMAIN-SUFFIX, ogury.co
 DOMAIN-SUFFIX, ogury.com
 DOMAIN-SUFFIX, presage.io
@@ -11477,16 +11471,6 @@ DOMAIN-SUFFIX, openxmarket.asia
 
 DOMAIN-SUFFIX, pubmatic.com
 DOMAIN-SUFFIX, pubmatic.co.jp
-
-DOMAIN-SUFFIX, segment.com
-DOMAIN-SUFFIX, segment.io
-DOMAIN-SUFFIX, segmenthub.com
-DOMAIN-SUFFIX, segmentify.com
-
-DOMAIN-SUFFIX, getsentry.com
-DOMAIN-SUFFIX, sentry.dev
-DOMAIN-SUFFIX, sentry.io
-DOMAIN-SUFFIX, sentry-cdn.com
 
 DOMAIN-SUFFIX, ssacdn.com
 DOMAIN-SUFFIX, supersonic.com
