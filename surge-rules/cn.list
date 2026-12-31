@@ -278,6 +278,7 @@ DOMAIN-SUFFIX, giteeusercontent.com
 DOMAIN-SUFFIX, moark.com
 
 
+DOMAIN-SUFFIX, oschina.cn
 DOMAIN-SUFFIX, oschina.net
 
 DOMAIN-SUFFIX, pgyer.com
@@ -5135,6 +5136,8 @@ DOMAIN-SUFFIX, miaoshou.net
 DOMAIN-SUFFIX, miaoshoucdn.com
 ## 仁科医疗科技有限公司服务域名，为北大口腔和一些其他国内医院小程序提供服务
 DOMAIN-SUFFIX, mingxuan.store
+## 纳里健康 浙ICP备2024069229号，为上海徐汇牙防所等多家医院提供服务
+DOMAIN-SUFFIX, ngarihealth.com
 ## 中国医药创新促进会
 DOMAIN-SUFFIX, phirda.com
 ## 山西省预约诊疗服务平台
@@ -5833,6 +5836,7 @@ DOMAIN-SUFFIX, medalink.cn # 百链学术搜索
 
 DOMAIN-SUFFIX, cae.cn # 中国工程院
 DOMAIN-SUFFIX, cas.cn # 中国科学院
+DOMAIN-SUFFIX, cass.cn # 中国社会科学院
 DOMAIN-SUFFIX, chinabooktrading.com # 中国历代典籍总目
 DOMAIN-SUFFIX, chinaxiv.org # 中国科学院科技论文预发布平台
 DOMAIN-SUFFIX, cidp.com.cn # CIDP制造业数字资源平台
@@ -7298,6 +7302,7 @@ DOMAIN-SUFFIX, ads.uc.cn
 DOMAIN-SUFFIX, adslot.uc.cn
 
 DOMAIN-SUFFIX, cnzz.com
+DOMAIN-SUFFIX, effirst.com
 DOMAIN-SUFFIX, mobmore.com
 DOMAIN-SUFFIX, puata.info
 DOMAIN-SUFFIX, shujupie.com
