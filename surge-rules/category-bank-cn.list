@@ -48,9 +48,11 @@ DOMAIN-SUFFIX, citic
 # All .中信 domains
 DOMAIN-SUFFIX, xn--fiq64b
 
+DOMAIN-SUFFIX, aibank.com
 DOMAIN-SUFFIX, cfc108.com
 DOMAIN-SUFFIX, chinaamc.com
 DOMAIN-SUFFIX, citic-prudential.com.cn
+DOMAIN-SUFFIX, citicaibank.cn
 DOMAIN-SUFFIX, citicbank.com
 DOMAIN-SUFFIX, citiccapital.com
 DOMAIN-SUFFIX, citiciam.com
@@ -174,6 +176,7 @@ DOMAIN-SUFFIX, unionpayintl.com
 
 DOMAIN-SUFFIX, 95508.com
 DOMAIN-SUFFIX, abchina.com
+DOMAIN-SUFFIX, abchina.com.cn
 DOMAIN-SUFFIX, bankcomm.cn
 DOMAIN-SUFFIX, bankcomm.com
 DOMAIN-SUFFIX, bankofbeijing.com.cn
@@ -187,11 +190,16 @@ DOMAIN-SUFFIX, cgbchina.com.cn
 DOMAIN-SUFFIX, cib.com.cn
 DOMAIN-SUFFIX, citibank.com.cn
 DOMAIN-SUFFIX, cmbc.com.cn
+DOMAIN-SUFFIX, crbank.com.cn
+DOMAIN-SUFFIX, hsbank.com.cn
 DOMAIN-SUFFIX, hxb.com.cn
 DOMAIN-SUFFIX, ibangbank.com
+DOMAIN-SUFFIX, jsbchina.cn
+DOMAIN-SUFFIX, nbcb.com.cn
 DOMAIN-SUFFIX, njcb.com.cn
 DOMAIN-SUFFIX, psbc.com
 DOMAIN-SUFFIX, spdb.com.cn
+DOMAIN-SUFFIX, suzhoubank.com
 DOMAIN-SUFFIX, whccb.com
 
 # 中国19家民营银行

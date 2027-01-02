@@ -153,6 +153,7 @@ DOMAIN-SUFFIX, ysx-mm.com
 
 ## Multi domains
 # Alfa-Bank
+DOMAIN-SUFFIX, alfa.fp.f6.security
 DOMAIN-SUFFIX, alfa.me
 DOMAIN-SUFFIX, alfabank.ru
 DOMAIN-SUFFIX, alfabank.sale
@@ -392,6 +393,7 @@ DOMAIN-SUFFIX, tinsurancefuture.ru
 DOMAIN-SUFFIX, tmiaf.ru
 DOMAIN-SUFFIX, tpension.ru
 DOMAIN-SUFFIX, travel-tec.ru
+DOMAIN-SUFFIX, tt.ru
 DOMAIN-SUFFIX, unidraw.io
 DOMAIN-SUFFIX, xn--90aifd0az.shop
 DOMAIN-SUFFIX, xn--b1aechhj6bof8g5a.site
@@ -439,6 +441,7 @@ DOMAIN-SUFFIX, vneshtbank.ru
 DOMAIN-SUFFIX, vtb-direct.com
 DOMAIN-SUFFIX, vtb-grants.fut.ru
 DOMAIN-SUFFIX, vtb.com
+DOMAIN-SUFFIX, vtb.fp.f6.security
 DOMAIN-SUFFIX, vtb.ru
 DOMAIN-SUFFIX, vtbbo.ru
 DOMAIN-SUFFIX, vtbglobalperspectives.com

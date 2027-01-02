@@ -1,3 +1,16 @@
+# 中国汽车工业协会
+DOMAIN-SUFFIX, autoreview.com.cn
+DOMAIN-SUFFIX, caam.org.cn
+# 中国汽车技术研究中心有限公司
+DOMAIN-SUFFIX, c-ncap.org.cn
+DOMAIN-SUFFIX, catarc.ac.cn
+# 中汽研科技有限公司
+DOMAIN-SUFFIX, catarc.tech
+# 全国汽车标准化技术委员会
+DOMAIN-SUFFIX, catarc.org.cn
+# 中国汽车工程学会
+DOMAIN-SUFFIX, sae-china.org
+
 # 汽车资讯
 ## 车质网
 DOMAIN-SUFFIX, 12365auto.com
@@ -14,6 +27,9 @@ DOMAIN-SUFFIX, cheyisou.com
 DOMAIN-SUFFIX, yiche.com
 DOMAIN-SUFFIX, yccdn.com
 
+## 第一电动网
+DOMAIN-SUFFIX, d1ev.com
+DOMAIN-SUFFIX, touchev.com
 ## 懂车帝
 # 渝ICP备2023013619号
 DOMAIN-SUFFIX, dcarapi.com
@@ -31,9 +47,15 @@ DOMAIN-SUFFIX, kakamobi.com
 DOMAIN-SUFFIX, maiche.com
 DOMAIN-SUFFIX, mc-cdn.cn
 DOMAIN-SUFFIX, mucang.cn
+## 卡车之家
+DOMAIN-SUFFIX, 360che.com
+DOMAIN-SUFFIX, 3imx.cn
+DOMAIN-SUFFIX, kcimg.cn
+## 爱卡汽车
+DOMAIN-SUFFIX, xcar.com.cn
+DOMAIN-SUFFIX, xcarimg.com
 
 # 汽车品牌
-DOMAIN-SUFFIX, byd.com # 比亚迪
 DOMAIN-SUFFIX, chery.cn # 奇瑞
 DOMAIN-SUFFIX, faw.cn # 一汽
 DOMAIN-SUFFIX, faw-vw.com # 一汽-大众
@@ -43,6 +65,15 @@ DOMAIN-SUFFIX, jac.com.cn # 江淮
 DOMAIN-SUFFIX, lixiang.com # 理想
 DOMAIN-SUFFIX, seres.cn # 赛力斯
 DOMAIN-SUFFIX, xiaopeng.com # 小鹏
+
+## 比亚迪
+DOMAIN-SUFFIX, byd.com
+DOMAIN-SUFFIX, bydauto.com.cn
+DOMAIN-SUFFIX, bydglobal.com
+DOMAIN-SUFFIX, bydoceanauto.com
+DOMAIN-SUFFIX, fangchengbao.com
+DOMAIN-SUFFIX, tengshiauto.com
+DOMAIN-SUFFIX, yangwangauto.com
 ## 领克
 DOMAIN-SUFFIX, lynkco-test.com
 DOMAIN-SUFFIX, lynkco.com

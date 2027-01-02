@@ -385,6 +385,8 @@ DOMAIN-SUFFIX, heavenlywind.cc
 # 欢乐互娱
 DOMAIN-SUFFIX, 123u.com
 DOMAIN-SUFFIX, huanle.com
+# 欢游互动
+DOMAIN-SUFFIX, hyhudong.com
 # 聚玩游戏
 DOMAIN-SUFFIX, juwan.com
 # ku25游戏平台
@@ -394,14 +396,16 @@ DOMAIN-SUFFIX, laohu.com
 DOMAIN-SUFFIX, wanmei.com
 DOMAIN-SUFFIX, wmsj.cn
 DOMAIN-SUFFIX, wmupd.com
-# 乐子网
-DOMAIN-SUFFIX, lezi.com
 # 乐都网 浙ICP备2024091002号-2
 DOMAIN-SUFFIX, ledu.com
+# 乐子网
+DOMAIN-SUFFIX, lezi.com
 # 龙图游戏 京ICP备11023195号
 DOMAIN-SUFFIX, longtugame.com
 # 乐府互娱
 DOMAIN-SUFFIX, lovengame.com
+# 蛮啾网络
+DOMAIN-SUFFIX, manjuu.com
 # 北京慕飞科技 京ICP备20006112号-2
 DOMAIN-SUFFIX, morefreegame.com
 # 途游
@@ -1271,10 +1275,10 @@ DOMAIN-SUFFIX, rrsp.com.cn
 DOMAIN-SUFFIX, qwapp.top
 DOMAIN-SUFFIX, qwdjapp.com
 DOMAIN-SUFFIX, yichengwlkj.com
-# 声动活泼
-DOMAIN-SUFFIX, shengfm.cn
 # SF轻小说二次元
 DOMAIN-SUFFIX, sfacg.com
+# 声动活泼
+DOMAIN-SUFFIX, shengfm.cn
 # 书海小说
 DOMAIN-SUFFIX, shuhai.com
 # 塔读小说
@@ -1302,6 +1306,8 @@ DOMAIN-SUFFIX, youxibao.com
 DOMAIN-SUFFIX, youxiniao.com
 # 游迅网
 DOMAIN-SUFFIX, yxdown.com
+# 再漫画
+DOMAIN-SUFFIX, zaimanhua.com
 # 战旗直播
 DOMAIN-SUFFIX, zhanqi.tv
 # 逐浪小说

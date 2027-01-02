@@ -216,9 +216,17 @@ DOMAIN-SUFFIX, offcn.com
 DOMAIN-SUFFIX, zggqzp.com
 DOMAIN-SUFFIX, zgjsks.com
 DOMAIN-SUFFIX, zgsydw.com
+# 清控紫荆教育
+DOMAIN-SUFFIX, ezijing.com
 # 高顿教育
 DOMAIN-SUFFIX, gaodun.com
 DOMAIN-SUFFIX, gaodunwangxiao.com
+DOMAIN-SUFFIX, gwy.com
+# 高途教育
+DOMAIN-SUFFIX, gaotu.cn
+DOMAIN-SUFFIX, gaotu100.com
+DOMAIN-SUFFIX, gsxcdn.com
+DOMAIN-SUFFIX, gsxtj.com
 # 高绩网
 DOMAIN-SUFFIX, gaojidata.com
 # 高考100
@@ -309,6 +317,9 @@ DOMAIN-SUFFIX, xiyouyingyu.com
 # 学科网
 DOMAIN-SUFFIX, xkw.com
 DOMAIN-SUFFIX, zxxk.com
+# 洋葱学园
+DOMAIN-SUFFIX, yangcong345.com
+DOMAIN-SUFFIX, yangcongxueyuan.com
 # 云助学
 DOMAIN-SUFFIX, yunzhuxue.com
 # “叶圣陶杯”全国中学生新作文大赛

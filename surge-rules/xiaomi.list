@@ -27,6 +27,7 @@ DOMAIN-SUFFIX, miwifi.com
 DOMAIN-SUFFIX, xiaomi.cn
 DOMAIN-SUFFIX, xiaomi.com
 DOMAIN-SUFFIX, xiaomi.net
+DOMAIN-SUFFIX, xiaomiauto.com
 DOMAIN-SUFFIX, xiaomicp.com
 DOMAIN-SUFFIX, xiaomidns.cn
 DOMAIN-SUFFIX, xiaomidns.com
@@ -51,9 +52,11 @@ DOMAIN-SUFFIX, xiaomixiaoai.com
 DOMAIN-SUFFIX, migames.com
 DOMAIN-SUFFIX, wali.com
 
-# 天星数科
+# Finance
 DOMAIN-SUFFIX, airstarfinance.net
 DOMAIN-SUFFIX, mipay.com
+DOMAIN-SUFFIX, mipay.net
+DOMAIN-SUFFIX, mixiaojin.com
 
 # 多看
 DOMAIN-SUFFIX, duokan.com

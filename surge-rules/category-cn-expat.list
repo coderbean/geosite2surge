@@ -1954,9 +1954,11 @@ DOMAIN-SUFFIX, citic
 # All .中信 domains
 DOMAIN-SUFFIX, xn--fiq64b
 
+DOMAIN-SUFFIX, aibank.com
 DOMAIN-SUFFIX, cfc108.com
 DOMAIN-SUFFIX, chinaamc.com
 DOMAIN-SUFFIX, citic-prudential.com.cn
+DOMAIN-SUFFIX, citicaibank.cn
 DOMAIN-SUFFIX, citicbank.com
 DOMAIN-SUFFIX, citiccapital.com
 DOMAIN-SUFFIX, citiciam.com
@@ -2018,6 +2020,7 @@ DOMAIN-SUFFIX, hhtravel.com
 DOMAIN-SUFFIX, hhtravel.com.tw
 DOMAIN-SUFFIX, izuchebao.com
 DOMAIN-SUFFIX, lvtds.com
+DOMAIN-SUFFIX, occpay.com
 DOMAIN-SUFFIX, shuntu.cn
 DOMAIN-SUFFIX, skysea.com
 DOMAIN-SUFFIX, suanya.cn
@@ -2117,6 +2120,7 @@ DOMAIN-SUFFIX, didiaustralia.blog
 DOMAIN-SUFFIX, didichuxing.com
 DOMAIN-SUFFIX, didiglobal.com
 DOMAIN-SUFFIX, didimobility.co.jp
+DOMAIN-SUFFIX, didipayment.com.cn
 DOMAIN-SUFFIX, didistatic.com
 DOMAIN-SUFFIX, diditaxi.com.cn
 DOMAIN-SUFFIX, hongyibo.com.cn
@@ -3046,6 +3050,7 @@ DOMAIN-SUFFIX, weibo
 DOMAIN-SUFFIX, xn--9krt00a # 微博
 
 DOMAIN-SUFFIX, 97973.com
+DOMAIN-SUFFIX, hstong.com
 DOMAIN-SUFFIX, krcom.cn
 DOMAIN-SUFFIX, picself.cn
 DOMAIN-SUFFIX, sina.cn
@@ -3811,6 +3816,7 @@ DOMAIN-SUFFIX, iot-tencent.com
 DOMAIN-SUFFIX, myapp.com
 DOMAIN-SUFFIX, qlivecdn.com
 DOMAIN-SUFFIX, qlogo.cn
+DOMAIN-SUFFIX, qmail.com
 DOMAIN-SUFFIX, qpic.cn
 DOMAIN-SUFFIX, qq.cn.com
 DOMAIN-SUFFIX, qq.com
@@ -3819,6 +3825,7 @@ DOMAIN-SUFFIX, qq.wang
 DOMAIN-SUFFIX, qqmail.com
 DOMAIN-SUFFIX, qzone.com
 DOMAIN-SUFFIX, rtx.com.cn
+DOMAIN-SUFFIX, rtxapp.com
 DOMAIN-SUFFIX, servicewechat.com
 DOMAIN-SUFFIX, tencent.cn
 DOMAIN-SUFFIX, tencent.co.id
@@ -3828,7 +3835,10 @@ DOMAIN-SUFFIX, tencent.com.hk
 DOMAIN-SUFFIX, tencent.net
 DOMAIN-SUFFIX, tencent.net.cn
 DOMAIN-SUFFIX, tencentads.com
+DOMAIN-SUFFIX, tencentmeeting.cn
+DOMAIN-SUFFIX, tencentmeeting.com
 DOMAIN-SUFFIX, tencentmiying.com
+DOMAIN-SUFFIX, tencentsuite.com
 DOMAIN-SUFFIX, tengmed.com
 DOMAIN-SUFFIX, tenpay.com
 DOMAIN-SUFFIX, tenpayglobal.com
@@ -3842,6 +3852,7 @@ DOMAIN-SUFFIX, weiyun.com
 DOMAIN-SUFFIX, wxcloudrun.com
 DOMAIN-SUFFIX, wxgateway.com
 DOMAIN-SUFFIX, wxlivecdn.com
+DOMAIN-SUFFIX, wxworklive.com
 
 # Short URL
 DOMAIN-SUFFIX, mmbizurl.cn
@@ -4018,6 +4029,7 @@ DOMAIN-SUFFIX, miwifi.com
 DOMAIN-SUFFIX, xiaomi.cn
 DOMAIN-SUFFIX, xiaomi.com
 DOMAIN-SUFFIX, xiaomi.net
+DOMAIN-SUFFIX, xiaomiauto.com
 DOMAIN-SUFFIX, xiaomicp.com
 DOMAIN-SUFFIX, xiaomidns.cn
 DOMAIN-SUFFIX, xiaomidns.com
@@ -4042,9 +4054,11 @@ DOMAIN-SUFFIX, xiaomixiaoai.com
 DOMAIN-SUFFIX, migames.com
 DOMAIN-SUFFIX, wali.com
 
-# 天星数科
+# Finance
 DOMAIN-SUFFIX, airstarfinance.net
 DOMAIN-SUFFIX, mipay.com
+DOMAIN-SUFFIX, mipay.net
+DOMAIN-SUFFIX, mixiaojin.com
 
 # 多看
 DOMAIN-SUFFIX, duokan.com
